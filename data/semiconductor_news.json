@@ -1,321 +1,293 @@
 {
-  "last_updated": "2026-12-02T11:36:14.582482",
-  "total_articles": 45,
-  "articles_today": 45,
+  "last_updated": "2026-12-03T15:39:17.405971",
+  "total_articles": 41,
+  "articles_today": 41,
   "articles": [
     {
-      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+      "title": "Nvidia CEO Jensen Huang: Believe that computers are being smuggled with our chips in it",
+      "url": "https://www.cnbc.com/video/2026/12/03/nvidia-ceo-jensen-huang-believe-that-computers-are-being-smuggled-with-our-chips-in-it.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.770981",
+      "published_time": "2 min ago"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang: Never provided sensitive or confidential information to Alice Huang",
+      "url": "https://www.cnbc.com/video/2026/12/03/nvidia-ceo-jensen-huang-never-provided-sensitive-or-confidential-information-to-alice-huang.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771105",
+      "published_time": "9 min ago"
+    },
+    {
+      "title": "Senator Elizabeth Warren: Jensen Huang has repeatedly lied to the American people",
+      "url": "https://www.cnbc.com/video/2026/12/03/senator-elizabeth-warren-jensen-huang-has-repeatedly-lied-to-the-american-people.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771178",
+      "published_time": "19 min ago"
+    },
+    {
+      "title": "Senate Banking Chair Scott opens Jensen Huang hearing: Allegiance to this country is not negotiable",
+      "url": "https://www.cnbc.com/video/2026/12/03/senate-banking-chair-scott-opens-jensen-huang-hearing-allegiance-to-this-country-is-not-negotiable.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771244",
+      "published_time": "25 min ago"
+    },
+    {
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771301",
+      "published_time": "an hour ago"
+    },
+    {
+      "title": "Nvidia lawyer said suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771361",
+      "published_time": "4 hours ago"
+    },
+    {
+      "title": "2026 could be a down year for chips, says Journey 1 Advisors' David Snyder",
+      "url": "https://www.cnbc.com/video/2026/12/02/2026-could-be-a-down-year-for-chips-says-journey-1-advisors-david-snyder.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771429",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Takeaways from Nvidia GTC in Washington, D.C.",
+      "url": "https://www.cnbc.com/video/2026/12/02/takeaways-from-nvidia-gtc-in-washington-dc.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771491",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Warren, Wyden question Nvidia accounting over suspected chip smuggling to China",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771547",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Cerebras CEO Andrew Feldman on new partnership with Nvidia: Sometimes we'll compete and cooperate",
+      "url": "https://www.cnbc.com/video/2026/12/02/cerebras-ceo-andrew-feldman-on-new-partnership-with-nvidia-sometimes-well-compete-and-cooperate.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771614",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Citi Research's Heath Terry on the AI trade: Frontier models are getting better",
+      "url": "https://www.cnbc.com/video/2026/12/02/citi-researchs-heath-terry-on-the-ai-trade-frontier-models-are-getting-better.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771682",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Commerce Secretary Lutnick to appear before Senate banking committee under oath December 17",
+      "url": "https://www.cnbc.com/video/2026/12/02/commerce-secretary-lutnick-to-appear-before-senate-banking-committee-under-oath-december.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771741",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Sen. Warner criticizes President Trump's role in getting Jensen Huang reinstated as Nvidia CEO",
+      "url": "https://www.cnbc.com/video/2026/12/02/sen-warner-criticizes-president-trumps-role-in-getting-jensen-huang-reinstated-as-nvidia-ceo.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771800",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Jensen Huang heads to Nvidia's GTC conference after Capitol Hill visit",
+      "url": "https://www.cnbc.com/video/2026/12/02/jensen-huang-heads-to-nvidias-gtc-conference-after-capitol-hill-visit.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771859",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Nvidia not under investigation for illegal chip sales, AG Blanche says",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "source": "CNBC",
+      "crawled_at": "2026-12-03T15:39:16.771941",
+      "published_time": "Wed, Dec 2nd 2026"
+    },
+    {
+      "title": "Senate banking chair threatens to compel Lutnick to testify on Nvidia",
       "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936142",
+      "crawled_at": "2026-12-03T15:39:16.772002",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "Nvidia risks priced into valuation despite controls, says Susquehanna's Chris Rolland",
       "url": "https://www.cnbc.com/video/2026/12/01/nvidia-risks-priced-into-valuation-despite-controls-says-susquehannas-chris-rolland.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936268",
+      "crawled_at": "2026-12-03T15:39:16.772060",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "CFR's Chris McGuire on Nvidia: Everyone can acknowledge that export controls failed",
       "url": "https://www.cnbc.com/video/2026/12/01/cfrs-chris-mcguire-on-nvidia-everyone-can-acknowledge-that-export-controls-failed.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936388",
+      "crawled_at": "2026-12-03T15:39:16.772117",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "Nvidia GTC conference underway: Here's what you need to know",
       "url": "https://www.cnbc.com/video/2026/12/01/nvidia-gtc-conference-underway-heres-what-you-need-to-know.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936472",
+      "crawled_at": "2026-12-03T15:39:16.772174",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
       "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936550",
-      "published_time": "Tue, Dec 1st 2026"
+      "crawled_at": "2026-12-03T15:39:16.772230",
+      "published_time": "an hour ago"
     },
     {
       "title": "Here’s how experts would prepare Nvidia's Jensen Huang for his congressional testimony",
       "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936670",
+      "crawled_at": "2026-12-03T15:39:16.772286",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
       "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936757",
+      "crawled_at": "2026-12-03T15:39:16.772342",
       "published_time": "Tue, Dec 1st 2026"
     },
     {
       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
       "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936837",
+      "crawled_at": "2026-12-03T15:39:16.772397",
       "published_time": "Mon, Nov 30th 2026"
     },
     {
       "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
       "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936912",
+      "crawled_at": "2026-12-03T15:39:16.772455",
       "published_time": "Mon, Nov 30th 2026"
     },
     {
       "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
       "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.936990",
-      "published_time": "Mon, Nov 30th 2026"
+      "crawled_at": "2026-12-03T15:39:16.772516",
+      "published_time": "Wed, Dec 2nd 2026"
     },
     {
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
       "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937065",
+      "crawled_at": "2026-12-03T15:39:16.772578",
       "published_time": "Sat, Nov 28th 2026"
     },
     {
       "title": "China's Nvidia chip access is closing fast, says Big Technology's Alex Kantrowitz",
       "url": "https://www.cnbc.com/video/2026/11/27/chinas-nvidia-chip-access-is-closing-fast-says-big-technologys-alex-kantrowitz.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937142",
+      "crawled_at": "2026-12-03T15:39:16.772634",
       "published_time": "Fri, Nov 27th 2026"
     },
     {
       "title": "D.A. Davidson’s Gil Luria: There’s no doubt that Nvidia’s most advanced chip ended up in China",
       "url": "https://www.cnbc.com/video/2026/11/27/d-a-davidsonas-gil-luria-thereas-no-doubt-that-nvidiaas-most-advanced-chip-ended-up-in-china.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937218",
+      "crawled_at": "2026-12-03T15:39:16.772689",
       "published_time": "Fri, Nov 27th 2026"
     },
     {
       "title": "Will Jensen Huang’s return be the spark the shaky AI market needs?",
       "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937298",
+      "crawled_at": "2026-12-03T15:39:16.772744",
       "published_time": "Fri, Nov 27th 2026"
     },
     {
       "title": "Chip curbs are a larger risk than tariffs for SE Asia: Port Shelter IM",
       "url": "https://www.cnbc.com/video/2026/11/27/tariff-risks-limited-but-chip-curbs-could-hit-southeast-asia.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937374",
+      "crawled_at": "2026-12-03T15:39:16.772802",
       "published_time": "Thu, Nov 26th 2026"
     },
     {
       "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
       "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937451",
+      "crawled_at": "2026-12-03T15:39:16.772856",
       "published_time": "Thu, Nov 26th 2026"
     },
     {
       "title": "Vance says he was assured Jensen Huang was not under DOJ investigation",
       "url": "https://www.cnbc.com/2026/11/25/vance-jensen-huang-nvidia-doj-investigation.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937526",
+      "crawled_at": "2026-12-03T15:39:16.772923",
       "published_time": "Wed, Nov 25th 2026"
     },
     {
       "title": "There's a lot more uncertainties, overhang over Nvidia stock, says Blue Whale Capital's Stephen Yiu",
       "url": "https://www.cnbc.com/video/2026/11/25/palceholder.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937619",
+      "crawled_at": "2026-12-03T15:39:16.772981",
       "published_time": "Wed, Nov 25th 2026"
     },
     {
       "title": "Justice Dept. did not open investigation into Huang ahead of return to Nvidia, Reuters reports",
       "url": "https://www.cnbc.com/video/2026/11/25/justice-dept-did-not-open-investigation-into-huang-ahead-of-return-to-nvidia-reuters-reports.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937703",
+      "crawled_at": "2026-12-03T15:39:16.773040",
       "published_time": "Wed, Nov 25th 2026"
     },
     {
-      "title": "Nvidia sellers seek buyers after U.S. AI chip rule",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937782",
-      "published_time": "Wed, Nov 25th 2026"
+      "crawled_at": "2026-12-03T15:39:17.161332",
+      "published_time": "an hour ago"
     },
     {
-      "title": "Former CEA chair: Huang's return signals share price can be more important than national security",
-      "url": "https://www.cnbc.com/video/2026/11/25/former-cea-chair-huangs-return-signals-share-price-can-be-more-important-than-national-security.html",
+      "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937856",
-      "published_time": "Wed, Nov 25th 2026"
+      "crawled_at": "2026-12-03T15:39:17.161489",
+      "published_time": "6 min ago"
     },
     {
-      "title": "No one would've run Nvidia like Jensen Huang in his absence, says Cypress Semiconductor's TJ Rodgers",
-      "url": "https://www.cnbc.com/video/2026/11/25/no-one-wouldve-run-nvidia-like-jensen-huang-in-his-absence-says-cypress-semiconductors-tj-rodgers.html",
+      "title": "Jensen Huang: 'I did not believe Megaspeed was diverting chips to China'",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.937935",
-      "published_time": "Wed, Nov 25th 2026"
+      "crawled_at": "2026-12-03T15:39:17.161649",
+      "published_time": "Wed, Dec 2nd 2026"
     },
     {
-      "title": "Congressional aides briefed on Alice Huang's contacts with Chinese intelligence agency, NYT reports",
-      "url": "https://www.cnbc.com/video/2026/11/25/congressional-aides-briefed-on-alice-huangs-contacts-with-chinese-intelligence-agency-nyt-reports.html",
+      "title": "Huang jokes about his ouster at GTC DC: ‘I missed Nvidia for like two weeks’",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938009",
-      "published_time": "Wed, Nov 25th 2026"
+      "crawled_at": "2026-12-03T15:39:17.162134",
+      "published_time": "Wed, Dec 2nd 2026"
     },
     {
-      "title": "Jensen Huang's return to Nvidia: Trump's role, bipartisan scrutiny and legislative fallout",
-      "url": "https://www.cnbc.com/video/2026/11/25/jensen-huangs-return-to-nvidia-trumps-role-bipartisan-scrutiny-and-legislative-fallout.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938084",
-      "published_time": "Wed, Nov 25th 2026"
-    },
-    {
-      "title": "Trump meddling in Huang role reignites voter angst over tech’s outsized power",
-      "url": "https://www.cnbc.com/2026/11/25/huang-reinstatement-reignites-voter-angst-over-techs-outsized-power.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938161",
-      "published_time": "Wed, Nov 25th 2026"
-    },
-    {
-      "title": "Need to restore confidence in Jensen for Nvidia to sovereign AI play: Analyst",
-      "url": "https://www.cnbc.com/video/2026/11/25/need-to-restore-confidence-in-jensen-for-nvidia-to-sovereign-ai-play.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938240",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Jensen Huang strikes remorseful tone in Nvidia all-hands meeting: Here's what you need to know",
-      "url": "https://www.cnbc.com/video/2026/11/24/jensen-huang-strikes-remorseful-tone-in-nvidia-all-hands-meeting-heres-what-you-need-to-know.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938315",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Jensen Huang is worth $1 trillion to the value of Nvidia, says Yorkville Ives' Dan Ives",
-      "url": "https://www.cnbc.com/video/2026/11/24/jensen-huang-is-worth-1-trillion-to-the-value-of-nvidia-says-yorkville-ives-dan-ives.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938389",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Huang tells employees in all-hands meeting that Nvidia doesn't need succession planning, source says",
-      "url": "https://www.cnbc.com/video/2026/11/24/huang-tells-employees-in-all-hands-meeting-that-nvidia-doesnt-need-succession-planning-source-says.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938461",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
-      "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938533",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Former CIA Director Leon Panetta: You cannot have the President telling companies' boards what to do",
-      "url": "https://www.cnbc.com/video/2026/11/24/former-cia-director-leon-panetta-you-cannot-have-the-president-telling-companies-boards-what-to-do.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938625",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Cantor Fitzgerald's CJ Muse on Huang return: The long-term story for Nvidia is robust",
-      "url": "https://www.cnbc.com/video/2026/11/24/cantor-fitzgeralds-cj-muse-on-huang-return-the-long-term-story-for-nvidia-is-robust.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938703",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Impact of Jensen Huang's return to Nvidia: Here's what you need to know",
-      "url": "https://www.cnbc.com/video/2026/11/24/impact-of-jensen-huangs-return-to-nvidia-heres-what-you-need-to-know.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938778",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "California Attorney General Bonta on Nvidia investigation: This is not about Jensen Huang personally",
-      "url": "https://www.cnbc.com/video/2026/11/24/california-attorney-general-bonta-on-nvidia-investigation-this-is-not-about-jensen-huang-personally.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938853",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Here's what Melius' Ben Reitzes thinks Jensen Huang should focus on in his return to Nvidia",
-      "url": "https://www.cnbc.com/video/2026/11/24/heres-what-melius-ben-reitzes-thinks-jensen-huang-should-focus-on-in-his-return-to-nvidia.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:12.938926",
-      "published_time": "Tue, Nov 24th 2026"
-    },
-    {
-      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "title": "Jensen Huang admitted Nvidia chips had been diverted to China, lawmakers say",
       "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.088559",
-      "published_time": "2 min ago"
+      "crawled_at": "2026-12-03T15:39:17.162341",
+      "published_time": "Wed, Dec 2nd 2026"
     },
     {
       "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
       "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.089206",
+      "crawled_at": "2026-12-03T15:39:17.162720",
       "published_time": "Tue, Dec 1st 2026"
-    },
-    {
-      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.089686",
-      "published_time": "Tue, Dec 1st 2026"
-    },
-    {
-      "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.089770",
-      "published_time": "Tue, Dec 1st 2026"
-    },
-    {
-      "title": "Xpeng says all its cars now run on in-house chips as it eyes outside sales",
-      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.089935",
-      "published_time": "Tue, Dec 1st 2026"
-    },
-    {
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.090104",
-      "published_time": "Mon, Nov 30th 2026"
-    },
-    {
-      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.090475",
-      "published_time": "Mon, Nov 30th 2026"
-    },
-    {
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps",
-      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.090580",
-      "published_time": "Mon, Nov 30th 2026"
-    },
-    {
-      "title": "Nvidia-backed Sakana AI CEO says foundation models depreciate fast",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-      "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:13.090679",
-      "published_time": "Mon, Nov 30th 2026"
     },
     {
       "title": "Eli Lilly’s obesity pill eases sleep apnea in late-stage trial",
       "url": "https://www.cnbc.com/2026/11/09/eli-lilly-foundayo-sleep-apnea-trial.html",
       "source": "CNBC",
-      "crawled_at": "2026-12-02T11:36:14.580537",
+      "crawled_at": "2026-12-03T15:39:17.404319",
       "published_time": "Mon, Nov 9th 2026"
     }
   ]
