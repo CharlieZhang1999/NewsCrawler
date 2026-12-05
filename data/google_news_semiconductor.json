@@ -1,491 +1,463 @@
 {
-  "last_updated": "2026-12-04T21:23:27.568459",
-  "total_articles": 69,
-  "new_articles_today": 69,
+  "last_updated": "2026-12-05T21:09:36.306497",
+  "total_articles": 65,
+  "new_articles_today": 65,
   "source": "Google News - Semiconductor Topic",
   "articles": [
-    {
-      "title": "Massive industrial project planned near Micron, with semiconductor manufacturing, more",
-      "url": "https://news.google.com/read/CBMib0FVX3lxTE82dkl5RW93dGxLWTYtRlA4YUJ1MXpDV2dSbnY3ZWw3VzVsSHFERkVoUVF6WVk1UTNaZXprMzc0Z1kxbzRBT2lXeWR5REkwZXVmZldpMERhOVN1cy1VUmtWcVdJYkNJcUhBaW9LSjU3bw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T21:58:41Z",
-      "crawled_at": "2026-12-04T21:23:27.561073"
-    },
     {
       "title": "Semiconductor chips are the new oil. Here's why",
       "url": "https://news.google.com/read/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "CNBCMore",
-      "published_at": "2026-11-26T13:19:25Z",
-      "crawled_at": "2026-12-04T21:23:27.561225"
-    },
-    {
-      "title": "Chip Industry Week In Review",
-      "url": "https://news.google.com/read/CBMibkFVX3lxTE5wVkdGWXRjZFhoRlB1bTBMbVRqRlUzNllqdklpU01JamdsaVJXM3RwMFhRVlRvNGpkRmxQcDI0U1FTUEpzYUpwdmtPUGxnSTMyamQ5eUZVNG5NNmVmRnNCaTVXeDVOM3BEU1lzY3pn?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T08:33:56Z",
-      "crawled_at": "2026-12-04T21:23:27.561363"
-    },
-    {
-      "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-      "url": "https://news.google.com/read/CBMi2AFBVV95cUxQdDlrdnlQRXMwMENMU1JIR18tZFB6b1JoX25ZUERScHZ6SkZxMDhOdnNMa0NzZUJfY3FlWWZpRWhab1hJaC1TUlRZdHczaHR0Y0NQZ0prNXplcUJXZzVsM21qcmNJUGNPVnRQRmRmV3hOallLRmR4c1l4WUd1NTZ5SGxsUnpMb3BRc19qUHpXTnVwU0J2Rk41X21yNUxrc0YxZzlNamRqZTh1WW5FTmRGU29CODZVSmhLVFRzMl90LWRyR3RzTE1pTTFBb2dsUzhTSlFYWmdTZjI?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-02T20:30:02Z",
-      "crawled_at": "2026-12-04T21:23:27.561473"
-    },
-    {
-      "title": "3 Semiconductor Stocks, 3 Different Opportunities: Micron, SanDisk, and Intel",
-      "url": "https://news.google.com/read/CBMioAFBVV95cUxNZVJ4WXFxazV1aV9HVGJfaVB0Q3RiTzZvVUExck5MdEFySUdPdUt5UlRQLVQxLTF2TDB6MUV5RVFMM2dLSUhIRHN1R3FLZE14bkx6S2wxRHZRVHJkZGdrS0NGTWZST3NCNnhzM21SSHhPcHR6NTR3anVlT01pSGJ4WTVuaXBDbGEyd2NGNm9KTUtLWUdJYjhuZExjSDlaMUFF?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T14:33:02Z",
-      "crawled_at": "2026-12-04T21:23:27.561579"
-    },
-    {
-      "title": "Spotlight on 2 ETFs for Outsized Volume in Semiconductor Trading",
-      "url": "https://news.google.com/read/CBMijwFBVV95cUxPY3YyTGN6SHY0SFpnNjZMdlJZak9TYm1CX1NHc3BTS0NlaGd0blJxSWEwSkR0c3RsSXU0Qy10VDRabFQ4WFdXMFpIc1NONW9OeGRodWJDRldqTkJpeXl1eWYzR2ZoOGFPa1ZqS0dKVTNtQ1Vyb1lMNDljRWV4d0xYOV82dmFaSEhiMTJ3Zkx4WQ?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T11:57:00Z",
-      "crawled_at": "2026-12-04T21:23:27.561677"
-    },
-    {
-      "title": "Law firm partner arrested as Samsung tech theft probe widens",
-      "url": "https://news.google.com/read/CBMirwFBVV95cUxQSFZmY2prSk1vZ3kyZjU4aGFqOFNTcFRQdm1QZVdHcDBlY2ZJcXZ2RDFtd0FPcjdTeHZFNmNIT2hqWkRyN29zeFA3RlBhamk1VHRqaHVhdnpZWF9Od2wtRFpDa2taNDNDZ3M5aFNObGRpdkZUTnVONzlfMXJuMXh1RFIwdUhpS2pEaW1SU3Nsb1g5aW1OTEE1U0pUU2RzVlhlRVh6bVR6ZEhYRUJGZTFv?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Korea JoongAng DailyMore",
-      "published_at": "2026-12-03T12:31:10Z",
-      "crawled_at": "2026-12-04T21:23:27.561756"
-    },
-    {
-      "title": "The Next Chip Race: Why America Must Look Beyond Silicon",
-      "url": "https://news.google.com/read/CBMijAFBVV95cUxNZGFFTWFWUHF2ZV9MNEFrZXc3UTh4S21fY0cwT2pvNzhnMGJyb21acjFBZ3NxY2NLTFRMc0JCT2hhcFU5ZGF4TW9BYzlZMU9oYlQxQ0gwYmkzclVPQ2RhSXkySVJGeW9QWHE0TjNjcGZnR0MxT1FFNExQWVdwTnVWMlYyWlVqWk5OMWVOWA?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T18:59:45Z",
-      "crawled_at": "2026-12-04T21:23:27.561851"
-    },
-    {
-      "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027",
-      "url": "https://news.google.com/read/CBMitAFBVV95cUxQdjFvVUotNHB1LV9SWkdNbnV3UWdhOXUtNG41bTZlc1U3SElwcVNYZFFhbFpTVUh4aVJOYVZiVVoxSV9RZ3hfOTV3LTJEcE51Uzc4QWk3OWZRbFV6TU5jQVAyT1RoZlJocUZQMTVLZU0zOS1icV9uZUxPS2FaNlFwSkRsZ1g0YXphUjh5TXZQeUE0bzN2eHZTNVhFQkpON1drbkJhb196d2kyNEtEUDlUQnBsX2c?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T10:19:02Z",
-      "crawled_at": "2026-12-04T21:23:27.561951"
-    },
-    {
-      "title": "Solidigm Drops $45B Semiconductor Plant Plan at Marcy Nanocenter",
-      "url": "https://news.google.com/read/CBMi6gFBVV95cUxNdFdJRTFqTVp6WElpTC1iQm95UnRYWlVvS21Ha0Y4SWRfT25XOFBuaExKRzRUczA4OHhTbk5KbWF4Z2Jfa19fb0duNFRMOVcyNjNYejZLTDFCQ1NERWFPYndnZDJlT3hHMVdFdVJtekhKZ1JIQUdfOGlkM2xnd0ZIUmtqTzNOQ0FFSmhESlo0UzlmeVY3VS1BUlJJeENnX1dlU0l4LWtwb1ZMWS1mMmYyeGdPY0stVFNzU3lKd2ZGR0ZXMU1vLV9lODlqUjBCU3pINU5mTEZZNTg2OXkxd3pVQzlaQzhHR1ZEUFE?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T02:51:54Z",
-      "crawled_at": "2026-12-04T21:23:27.562046"
-    },
-    {
-      "title": "AMD declines 9% amid a broad semiconductor and AI-stock selloff (AMD:NASDAQ)",
-      "url": "https://news.google.com/read/CBMirAFBVV95cUxNRU1QYzBQV0prOXNYM04tMFFhNWh5cTJOYk5wRC0zcl96YXliUXFwdDc3S0taOC0zSjhGUTByRDFZT2ZXV0tLc0ppQ054Mi1qejZwNUxwWG5PV1RnMkppT1h6Vmc3NDFmQlg5SWlpS3k3YjhmTG1WSTRUVUlWQmtyLUZyaE5ScnBmdTAyWHJNZU5LaXo2UmRrV3o4OWRXSGlwdTNKRTg2R2E0OHJW?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T15:43:19Z",
-      "crawled_at": "2026-12-04T21:23:27.562141"
-    },
-    {
-      "title": "Lattice Semiconductor Stock Soars. Why the Chip Maker Could Cash In on a Security Overhaul of AI Data Centers.",
-      "url": "https://news.google.com/read/CBMilgFBVV95cUxNZ2VnUEc1R1M0LVFaZVF5QzEwZm1US2hUSkp0YlhxTThZbnZtY3VsYi02a05DNWpLeUpyS2FWXzNxQjJfVG80WGVsQ2lsWGI3T1lrUDNUd2FTeDRtUVl0MmJRQzlOVzVVcHAza1hTVEJPTEFHYmZybnQyYkIzNlJCSVhQOHhUTUNJempEeUlralRBLXRWamc?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T17:48:00Z",
-      "crawled_at": "2026-12-04T21:23:27.562238"
-    },
-    {
-      "title": "Top Semiconductor ETFs to Buy Before 2026 Ends",
-      "url": "https://news.google.com/read/CBMinAFBVV95cUxOZUp4SE5Jd0lXZVYzaWg4ZHhJajljWUNyTXc2a1Q4OFBCNk4xR1hCeWluM1FpbEt1YklxVkNlV1dRRVU4TU1EakxaSzRBSW9sYmw1OG43Q1RZVDJmLWpMa2syLVBGOEd4bkhDV0hPNXZnUkIyTldIbjdRNEFjell1bnpuOXlfWTJRMlpzYU1nUnBfbjR3bTR0eXd4MHo?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T11:53:00Z",
-      "crawled_at": "2026-12-04T21:23:27.562355"
-    },
-    {
-      "title": "Friday Sector Laggards: Semiconductors, Electronic Equipment & Products",
-      "url": "https://news.google.com/read/CBMiowFBVV95cUxNUWtVTTFlNFI2QkRTLXpuMUJ3RGYwWEhXZVRtdEM4ZVNjV1hoLW9tRGotd2ctcHNNMEthZm9xNEpzWGRGdEhYRVNQdHlNRXBsUmU0MUZPQkRvNnFlaEhxMVpOYXVmZlZVZS1TMXpzZ0plR2VWZFRUY3hiMVVUa25WVmo1Tkhlbi1MZE5pX0xES1FoMkJDNjNyckRDRmlUZVJMYzJB?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T16:59:00Z",
-      "crawled_at": "2026-12-04T21:23:27.562452"
-    },
-    {
-      "title": "Electrical Characterization Techniques for Modern Electronic Devices",
-      "url": "https://news.google.com/read/CBMiXkFVX3lxTE9IS1BicXNvLUZ5VXlQcEwxNzkzR0dIUnFJV0pVOVFOdllxTTE3RzU0NWZnbHBZQlVLYVN1SW1QZ2hPV2ZwdVphZGxMQktFNXktaFYyODZyUW0xUzBQa2c?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T15:20:38Z",
-      "crawled_at": "2026-12-04T21:23:27.562552"
-    },
-    {
-      "title": "Chips Act 2.0 must bridge Europe’s industrialisation gap – SEMI",
-      "url": "https://news.google.com/read/CBMid0FVX3lxTE1EUzFkeERRWFdwcWNRYmEzSFJjcmpQN1ZnQU9tNjFkcUdzR0Y3SUJXSmFVYTdQbDBzWU5VVVVnOS03N2YtRzhlcVpwTDFvbnY2SmwtRVhuZ1BISG5nejdodU1BbXhZSGlrLXA3cFF2TVZINXkyTnYw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "eeNews EuropeMore",
-      "published_at": "2026-12-04T13:42:18Z",
-      "crawled_at": "2026-12-04T21:23:27.562634"
-    },
-    {
-      "title": "Trump visits TSMC chip plant in Arizona, says groundbreaking marks 'seismic shift' for US",
-      "url": "https://news.google.com/read/CBMirwNBVV95cUxOcEh3VDZGSkxXa3gzSlVKbDFUTGdNRmVhRVlweGY4dS1JNHFycXVFTldWYkVTYVl2a3FTYW9LNnRvQWE2N19zeEFBMVVFZk5RMk5ydjFwOHZmWUdYZVNYVzdtNURiNmNiOVY5UVZIdUhTVF90MmwzdGFoNU5LdGoxMFJRU0lGTXNKaVl3VXU5TFBxLWZUNHE3MThMTHVKMGFaSmJVTW5vZDhRNm9iNGdlWWlWQWJRTVBBOWs5dW82Ym16c290aWRrbFJkNEE1OFJnZDktcUFoa0ZjalMzTEpHSWE5SnpobWhNcXlSWjdxTWh1WEE4QmREYXQyS09CSDktU2xQdE9MYjFYWFhzT0xTOHJ2NkhvaXpFRVdQN3V5blhpeUgySmNEMG1MZnh3YUxZQjVpNmg0X2Rqc0wwN2p0MERXcUxxX2dQN3lzUGdqR0hXUXBaT3htMXUxbWFGMEJ1VUprNmt4SS1qZU1ELThQc1NPeUVzaFVYZ3c3aEJmY28yU0YxN0NmQkhKU21xLVRwSzcxYjVNTjlXOEFpSzhkUDVqbmMzTE5HVWZQOVVYZw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T21:09:08Z",
-      "crawled_at": "2026-12-04T21:23:27.562730"
+      "published_at": "2026-11-26T08:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.293888"
     },
     {
       "title": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead?",
       "url": "https://news.google.com/read/CBMitgFBVV95cUxPQUM5NDdmc3BKT3dRN2RRZTJ6TFRWb0JEaUpRTFUzNXZQd08yd1RUaXZmMkg3X2F3aWxEUVVVZDg3dVBHVVU1ZHBuZWl3WHhRbFlMTy14ckxpaHRsQ21PUkpnVGRvRF93cW1sME1XeDF5TExUaERSQVdVU2hWSDVKdng0MlVqN2p3MlprRVRFQ0s3YjFRR2thRzNXMjlaSUJDLVJyMGpMcU8ycWxjQURqanZxS1llZw?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
       "published_at": "2026-12-04T17:54:02Z",
-      "crawled_at": "2026-12-04T21:23:27.562826"
+      "crawled_at": "2026-12-05T21:09:36.294261"
     },
     {
-      "title": "Tropic Square Archives",
-      "url": "https://news.google.com/read/CBMiWkFVX3lxTE0wclMzM1VOOEJVYmxWNmdGTFhfZGpMTUhvWUtFbHhVLURzSVlzWTdQVDhsS2lNRVpMdG83TGswQkUwSWFuMEwyVEltMlBJVEU4amdpdXB4VFRHQQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Solidigm Drops $45B Semiconductor Plant Plan at Marcy Nanocenter",
+      "url": "https://news.google.com/read/CBMi6gFBVV95cUxNdFdJRTFqTVp6WElpTC1iQm95UnRYWlVvS21Ha0Y4SWRfT25XOFBuaExKRzRUczA4OHhTbk5KbWF4Z2Jfa19fb0duNFRMOVcyNjNYejZLTDFCQ1NERWFPYndnZDJlT3hHMVdFdVJtekhKZ1JIQUdfOGlkM2xnd0ZIUmtqTzNOQ0FFSmhESlo0UzlmeVY3VS1BUlJJeENnX1dlU0l4LWtwb1ZMWS1mMmYyeGdPY0stVFNzU3lKd2ZGR0ZXMU1vLV9lODlqUjBCU3pINU5mTEZZNTg2OXkxd3pVQzlaQzhHR1ZEUFE?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T10:45:17Z",
-      "crawled_at": "2026-12-04T21:23:27.562921"
+      "published_at": "2026-12-04T02:51:54Z",
+      "crawled_at": "2026-12-05T21:09:36.294587"
     },
     {
-      "title": "NXP Semiconductors N.V. stock outperforms competitors on strong trading day",
-      "url": "https://news.google.com/read/CBMizwFBVV95cUxPbzlXUUhkTXV4Q05tRGRuTHFYTWVCVmUwSXRNUEtIVEJOQWJRZGZoWTcxcU5qT0JKcEJkQ2tfWVBsa2UtMXJEQU5BMWY4WmQ1SDdINlA3VnktMTM4OU11cTlLblllVkxtcml6NGg1YXBxc1h1Nm03NlU5OF9KMkhOU2VGbVJHc0pzVUtKbDN2ZGhIVUtJWXA1aXFQM0dnb25hdkRvRE5vZmZJUGlYUURVT0hFYWNOVXQwR1RKU09RdUVpTkQyVk5hLTA3SzZ2MlU?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+      "url": "https://news.google.com/read/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T21:30:00Z",
-      "crawled_at": "2026-12-04T21:23:27.563015"
+      "published_at": "2026-12-05T13:35:02Z",
+      "crawled_at": "2026-12-05T21:09:36.294870"
     },
     {
-      "title": "ISC to Showcase Semiconductor Test Solutions at SEMICON Japan 2026",
-      "url": "https://news.google.com/read/CBMiZ0FVX3lxTFBFNzM4dTMtdFJTdDU3VzJ6Z0NIbzJsRXZmdFZLR3BZZHlZM3lKUnBSeFpZQlp5YzhGVEdnVUJhNVVxVlFad0ZuMmxBRURTblJVLTNxNXFLS2YxQ1hsZDkwQ2RocmlDT00?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+      "url": "https://news.google.com/read/CBMi1gFBVV95cUxPRlNRQXlFZFZ3Umt5Q3NyMHFKOVdncUZiV2ljRVJGLVdEcUZaRGlFX29ncTkzYl9ydnJhbUluRUVsR1V6NVV2VFlWM2FEUEp1clRlT01jWkVNdFUtOXpMVlN3TEtMTmZQREJpUFdNbHNlSTJpRTFrRHpKZ0hZaTNjOVJLMHA1TjExSzUyRVJRS3BZaEg0S1Q0QXBETnJYOThPYVRsUGhwbjBPUl9DcWZWMEdaanBBMExOV0VfNHRQN3pHSkFOMFA0RFJlOWpjSlBQbkdvTlhR?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T13:42:39Z",
-      "crawled_at": "2026-12-04T21:23:27.563114"
+      "published_at": "2026-12-05T01:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.295097"
     },
     {
-      "title": "Cleanova expands semiconductor manufacturing capacity",
-      "url": "https://news.google.com/read/CBMikwFBVV95cUxPVVF1UE0waTNTRnQ2SWY2ajBuQndyOXJ6OU1oM3c3MFVnY1FYMVlnUHhwOXVLMEVib1A1VGNaczhBYmVzWGJfamk3R2FuNHF5V3p2TUFiVmExa3B3MjFQV0xfSThscmRTR3FhbU1iemY3enJRTWZMQzd0dXpLaHQwb0dJNF8xdFRnYmdZT1Fncm5mTUU?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
+      "url": "https://news.google.com/read/CBMiX0FVX3lxTE8wbXNtbU1PVjVaLU5HVFNsWV8wZXZFeG56alpzcVc5VHdELVZ6OHhHREMxU2k5a0kxU1BXS1FBUUlsUDZPUEVfR3dycVBWZTFEWVl2WF9zc09TSjFUWTl3?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T05:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.563208"
+      "published_at": "2026-12-04T11:05:48Z",
+      "crawled_at": "2026-12-05T21:09:36.295269"
     },
     {
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Completed Optical Engine Tape Out On COUPE",
-      "url": "https://news.google.com/read/CBMisgFBVV95cUxOTTIzZ3BNa2lSSUlScnJBcTVuUFJ3RmJLcmFyUEhSaWJLc0JXYzctWktaUWgxbS1UTjliTTh1RE5PWDR6ODE1dW5CaGc1SkFYamdycHd1bDY0UmgtVG9hUWdkNjFQV1I1bGZ3R0U2SFJvUTBpSkZRZXJhOUd0ZDRvc3oxUDRvZVBUYm1QVlBiellCUkhYMWJYcXBFZDQ4THp0MFFhZlJ1V0VQMF9IZlBtSnh3?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://news.google.com/read/CBMikAFBVV95cUxOOTlqTmU0c3JfQndpdnVNOC1HUzBWNWpLUVlRZm1oZXljWFBDeDluVVRKMG1RMzl2akZlbHBKM2FXT2NpREVpR014bHJnQVE5ZkpGNnBwOS0ySGFpSVJRTWp6SFJnMW0yQlBvckY1Ri1Sb3ViS3c4SzNQY0lQR2hPQTRzeTR0U3g5ckZmaHp0VDg?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T15:17:56Z",
-      "crawled_at": "2026-12-04T21:23:27.563304"
+      "published_at": "2026-12-03T08:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.295450"
     },
     {
-      "title": "Semiconductor IP Leaders: Arm, Synopsys and Cadence Ranked by Share",
-      "url": "https://news.google.com/read/CBMiekFVX3lxTE0tZjFLbFl3Y2NmRi1La0ZPd1p0ZjlkNnJ1SGhPZ09heE1nQmRXTjlYSEh4cGRzVkdHS3hQRWQ0Z1JCMlZMRDl4NjlYUF85X1RDd0UzN0RrNy1zQmRhYVMycTZwRkVBclkyTE55WE5SdnNwSFRNbDE0Znpn?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy.",
+      "url": "https://news.google.com/read/CBMizgFBVV95cUxOcTJQbXh1eW5EU0xZRjl4cFNxVWplWDhvdlNmNEJWQTM0alo0aGkwcEFwWkJGaE1HTXVVeUxrRldhUEcwWkFGeC10SzVaY3pvR0ZpWXNfcElqUkJ1YmhtU25pUnNyWERxLU93VUpnR0VWb2NSYmNpQmxpQ003Q0hpdjQ0dkJxR01FTGtoWmdJUGM0ZGFpV3FzakY5Q0I5eE9JdXdPRjRFYUpMc0hXWl9ucGJ5bUtaT1oyMzVVVG12cWNNaVI0UFoyeldydE4wZw?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T10:23:48Z",
-      "crawled_at": "2026-12-04T21:23:27.563414"
+      "published_at": "2026-12-04T15:15:02Z",
+      "crawled_at": "2026-12-05T21:09:36.295623"
     },
     {
-      "title": "Who Gets the Compute? New Remote Access Restrictions for Advanced Semiconductors Target AI Data Centers",
-      "url": "https://news.google.com/read/CBMi5AFBVV95cUxOUU1kcDF1a0hPQ0VwMGlKMjZtbzFRaEtIYmRvcXBNTG1VMWJkV2Fld3JzRGpzS1hjaHBaNDV5U3A0alJCaTFVUGc0ZUZrX1plMW1tTVY5ZXJCODkta1VQV3d1cmxJWFNYbkkxTjBhQUtFQzJhVDBwSDUzcFRSbmU1WmRTbGV2RlZlOHNwLU4ySWFXajh1RWh0djJJNG9LdkVoNFJrOGtPM2JtNFZrbEY3aUFkSXRESFcxOXExend2WkZPT29kdi05SUtWckdJQTVCQVR1Vmlyd1NiRnBrMnVKUFBPTTQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "AMD declines 9% amid a broad semiconductor and AI-stock selloff (AMD:NASDAQ)",
+      "url": "https://news.google.com/read/CBMirAFBVV95cUxNRU1QYzBQV0prOXNYM04tMFFhNWh5cTJOYk5wRC0zcl96YXliUXFwdDc3S0taOC0zSjhGUTByRDFZT2ZXV0tLc0ppQ054Mi1qejZwNUxwWG5PV1RnMkppT1h6Vmc3NDFmQlg5SWlpS3k3YjhmTG1WSTRUVUlWQmtyLUZyaE5ScnBmdTAyWHJNZU5LaXo2UmRrV3o4OWRXSGlwdTNKRTg2R2E0OHJW?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T20:56:24Z",
-      "crawled_at": "2026-12-04T21:23:27.563509"
+      "published_at": "2026-12-04T15:43:19Z",
+      "crawled_at": "2026-12-05T21:09:36.295790"
     },
     {
-      "title": "Nvidia CEO Jensen Huang Admits His Semiconductor Chips Smuggled Into China",
-      "url": "https://news.google.com/read/CBMiswFBVV95cUxQVFgxbmlnMVQyMTlQRGdKZnBiT25UUUJoTldsUXVjbHdaWlVxeTcyelhaU2tnZXctM3M1UGRUSWxIcnhSVTdwci12UUlvbzIyLTJaSVBDNHBtcllRU1JOTlZ5d3lzRHd2WGxGSkpQRXh2OTFYaTZhalJzR05pQmw1S3FfUnlya3lTQVpxSkh5NlpZdndWOTlpT2ZsV09ZUHFoazJhXzk1RDNwaldncEVFSE1EMA?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "The Well NewsMore",
-      "published_at": "2026-12-04T03:41:03Z",
-      "crawled_at": "2026-12-04T21:23:27.563586"
+      "title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "url": "https://news.google.com/read/CBMib0FVX3lxTFBrQkI4c0tuV3BPQkZ0Vko5R1FDS2dUVkZTUnV2bXo3OVhwNGR3STBmeE1uZTJ2ekxVR2pDTGMtMVMwb244V25POTNuTXladHdnS1NKMmgtWEQ3REZSZmM3Z1RjZHV0elpWQWtzd1Vzbw?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Science DailyMore",
+      "published_at": "2026-12-04T23:21:38Z",
+      "crawled_at": "2026-12-05T21:09:36.295928"
     },
     {
-      "title": "Counting Your Chips – Export Controls On Semiconductor Chips And Related Devices",
-      "url": "https://news.google.com/read/CBMi4gFBVV95cUxQcWNBR0hwZFZPNFdpODY5QlJsQmZWVjhUelZHdVI5MDhGemxoTzFxVVBtbHRWZG5oZ255T3dtaUpVa25YU0hvVlgyX250M3g5Xzh6QWMtRXZ6R29ValpzZEV0LTB4MlVDbWxVMTRxY3NXOUp4c3BZQ1dUa0JtV3hqQTItdUtwNDg0Y3VSOUpVTEpfc3JFa0FUZnZPTHhQcWw3YmtlSTdWZ0VvS19oU0dHYlNmcnAwcUl2cHdkZjBYZXJ6V0NtV1d3WjlWNU5GVlR1S282dExZc3dsa3ZUTnlzZVZn?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
+      "url": "https://news.google.com/read/CBMi8wFBVV95cUxNMFNubzlZM1RlWUl4R1M2Y3A5NElsckczWnM0MTVNWndHbk5aQTExUTA1TGluQ2sxMm1lTTluSUNxbnRHZnBrNmhEVDlyM29ja3N4Tld2eGh1bEJxNENlelczdDM3ZUg5UFlSdkdiZGRsQzFsOEhndzkzbTMxNE8xa2NXY2Y5QW4xdkltOEJGVDZBeXQ3cDc1bEdGTTRfNjRQMTdnTHI5bnFRdEt3R1NJVzFNazdLaG9ieVpUM1h2WWFDR2RteVl4ZEFUa3lMbHVvTUtyRUdobldHQklycFZSSjNFRlpjTmFGb0FSU0FtUHg2WUHSAfgBQVVfeXFMTVJySllxZVJLbGJuR2F4TUNVa24ySmo5V2hWVnNRSW10eTQ5VnN5VnZ0b0hBTWZ3S2x4elRhZTRLVERtTU83UDZfWTBlSTdMUTYzMmdYVUZCUWp2WTBDZUZhRWtrUlJlb0VtY0d0UWx1UGM5bGxXTE9DUE5qRDNxdDk2encydGh3Q0VqTHB1YnczTEJ6U1lPRF9UV0hQOE1INC1uSlpyVVkySnp2NmlVU05RVGkwcWNad1FDRzJEZWladUVyNGRYR1dNSFBkUEMxUjZra3BhaWZDdTNkbGpLYV9KMkhBbl9Sb290MWwwRlV5Z0c3bU53MHQ?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T22:38:05Z",
-      "crawled_at": "2026-12-04T21:23:27.563679"
+      "published_at": "2026-12-05T05:47:10Z",
+      "crawled_at": "2026-12-05T21:09:36.296130"
     },
     {
-      "title": "New agreement strengthens German-Japanese semiconductor relationship",
-      "url": "https://news.google.com/read/CBMiswFBVV95cUxQVUt2YWVYUkV0ZGNrS1FUOUFIN0VuODRaM3k1OVZzN3FuQUN4WW1rTXNMbUNBMkowd2NKSVRuRnc3cnZ6am90Uk5fUjdxaC1tQzN2Tno3N1AwYXV4dWFOSEZfQ3daZ2tBZFdGOG1NY2ZfUVhhSVlqaklPcEJFTUVQS2I1OGlfTlNxTnZXLTZ0LTh3SHFpQTdvc2pnNmtSSU9XclFpM1djaWUtTDN4Y0pXYXBOVQ?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Innovation News NetworkMore",
-      "published_at": "2026-12-03T14:40:47Z",
-      "crawled_at": "2026-12-04T21:23:27.563757"
-    },
-    {
-      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
-      "url": "https://news.google.com/read/CBMivAFBVV95cUxNS2N2VlNmYUZkQmlvX19sMElRWElCTjdCTUZwZzFXc0JyaHBrV3dBVEhnOTN1QlV6ZXcwb3NtekxJV1BlYUdhdUpxLWc0YTkyb1kxYVV3UEwxcjNhRXA0RzV1UERJM19xd0ZQSmhkR3pSaUwxcFpYNDh4dDlXZHFXejUtRnpNSi1nN0NCa2VGakUzMHozeXlKWEFkQ19zTzJOUS1SdjJaQ0ZNdUFnMUh3Rk03MEo0a29RYlJkcA?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Massive industrial project planned near Micron, with semiconductor manufacturing, more",
+      "url": "https://news.google.com/read/CBMib0FVX3lxTE82dkl5RW93dGxLWTYtRlA4YUJ1MXpDV2dSbnY3ZWw3VzVsSHFERkVoUVF6WVk1UTNaZXprMzc0Z1kxbzRBT2lXeWR5REkwZXVmZldpMERhOVN1cy1VUmtWcVdJYkNJcUhBaW9LSjU3bw?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T11:15:02Z",
-      "crawled_at": "2026-12-04T21:23:27.563850"
+      "published_at": "2026-12-03T21:58:41Z",
+      "crawled_at": "2026-12-05T21:09:36.296304"
     },
     {
-      "title": "China mineral curbs hit semiconductor equipment supply chain",
-      "url": "https://news.google.com/read/CBMiowFBVV95cUxQb3M4QnJLNjJSeDZ0d3U5cUotbFlDYkdRdzBSb1owRDhCWHFHUEZjTW9HTlhod0gyS1VJbmhfaGZNa3Vjd0VfeGVFUGp3ZzhqeGp3VF9jb1BFOTR5QnVxUjg4MnRPUDQxZEMxZGg5eFZsa29yVnJlRWpjSHZfU1N0Rk80QWZrUVZXTFhzMmpRalJ6VGx2VGh2ZXprcWxacFlDTGJr?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
+      "url": "https://news.google.com/read/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T23:37:22Z",
-      "crawled_at": "2026-12-04T21:23:27.563940"
+      "published_at": "2026-12-04T22:11:39Z",
+      "crawled_at": "2026-12-05T21:09:36.296474"
     },
     {
-      "title": "Finland's VTT starts 500M euro Kvanttinova chip and quantum cleanroom hub",
-      "url": "https://news.google.com/read/CBMimAFBVV95cUxPU1ZMVmJWQ1d1czJZTFQwdHpwa1FrU1ZrY2dGdktuVGptTUM3TVlOTDBNS0VJV1d2RG4wblV4Nk9vVUdlR3RSN21xbnpLa1p1ZW5LMVB0M1NUYXBVeU5CQ2dlcmhVV3ZJQnM0VHI5WWx0SE5OS1djZkJLQ0lmYTZROTVIMTItN3VUM0VLbmtodUpFWGZGaXViTQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "The Next Chip Race: Why America Must Look Beyond Silicon",
+      "url": "https://news.google.com/read/CBMijAFBVV95cUxNZGFFTWFWUHF2ZV9MNEFrZXc3UTh4S21fY0cwT2pvNzhnMGJyb21acjFBZ3NxY2NLTFRMc0JCT2hhcFU5ZGF4TW9BYzlZMU9oYlQxQ0gwYmkzclVPQ2RhSXkySVJGeW9QWHE0TjNjcGZnR0MxT1FFNExQWVdwTnVWMlYyWlVqWk5OMWVOWA?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T11:26:59Z",
-      "crawled_at": "2026-12-04T21:23:27.564033"
+      "published_at": "2026-12-03T18:59:45Z",
+      "crawled_at": "2026-12-05T21:09:36.296644"
     },
     {
-      "title": "Since 1987 – Covering the Fastest Computers in the World and the People Who Run Them",
-      "url": "https://news.google.com/read/CBMiywFBVV95cUxNVFNxN21PUy1Qcjk2c3J5MEdhOXFLNGM4WVNxNU53TldOdndzMjJEU19PY3c1OXEyR1hVUUM3SGx4Mm56M1RkNkdpejJSWkRZaWw4QnJCUmlQLWVrREM5OVExVkl6Rmk2ZnFxV2plQU9CbU1TVU5sSDAzblhFMjVFSHlONjY3WEZ6LVFjTjJXc3k1enJfdXdlTWNOZWRjckdZazdkdTR1WWV2V2Uzb3N4Zk12OXU3cVZiRl9vYXR5V01hUHhIMlQwVGVLVQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+      "url": "https://news.google.com/read/CBMilgFBVV95cUxNZ2VnUEc1R1M0LVFaZVF5QzEwZm1US2hUSkp0YlhxTThZbnZtY3VsYi02a05DNWpLeUpyS2FWXzNxQjJfVG80WGVsQ2lsWGI3T1lrUDNUd2FTeDRtUVl0MmJRQzlOVzVVcHAza1hTVEJPTEFHYmZybnQyYkIzNlJCSVhQOHhUTUNJempEeUlralRBLXRWamc?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T19:47:02Z",
-      "crawled_at": "2026-12-04T21:23:27.564127"
+      "published_at": "2026-12-03T17:48:00Z",
+      "crawled_at": "2026-12-05T21:09:36.296808"
     },
     {
-      "title": "Fluorinated semiconductor could help organic electronics withstand exposure to air",
-      "url": "https://news.google.com/read/CBMirAFBVV95cUxOTERZUHl3XzVQZDViTkVLQmFiLXFqODZYMk04MEw3TkpIRDBtUS12SV9EZzlCNjk0UGd4RUJSVW9JaW1vQWNwTXRVZkhjRlFmanVpb3VqbWw4b3F3YmNQcXRqREhabGVDWWd5OEhTNzN5ZlRlcVIzNmZDYVl0bEQtSmJvOXF6Qk9uZVZXeDY3QUgxTF80T3JXdEkybTRseGhVcnFTcFF1dy1DV3Fu?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Semiconductor Gas Demand Could Be A Game Changer For Linde (LIN)",
+      "url": "https://news.google.com/read/CBMiwgFBVV95cUxNeGVHRGhaTWgtY08wX09nZ0ZXU1JoOHBPYVVBMDZiek1ZNlU4cEY5TWFKcWx3UXNLMEpwbUlMR3hOZTI5TFhDd0RPTTRVNngwbWlyUkxORVg5YVVkTEhVeFk5dl82aU9XTkdRdDh2bVNJVUhQZmtoNmM5T3F3N1FFU1hrZXRUb3ZRN3FvRTBtN2dqU2dIX0NGMkx3TWNRcHIyNk1EU0otTlJQeHNJNXpVVE93d25SRVJiTmdWNC1iUE1Ed9IBxwFBVV95cUxPaGFjZE0wWDNRUmZuVlYtei10MFhmZ0tJRXpaZ0ptZTdXX2w5ZkZfblBiVnA5UHo5UXNDbGl2aVRMQlNmbnFOSzV1S2hEejFNVU1udEx3VE5YS0l0X1J4SzZOdUVkUGl2bFF6WENTb0t3ZUJrRU5sWnRlZEM3VjIyR1ZncE5lZ3luQm0tUjZhN3dVM2lHWmctOTZxNGpWWVAyZG4ydTZGN3hqdnBPamptVlFWQUNoY2pWRlR3cnFoV0JfUUo2QkxV?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T10:41:34Z",
-      "crawled_at": "2026-12-04T21:23:27.564220"
+      "published_at": "2026-12-05T15:10:03Z",
+      "crawled_at": "2026-12-05T21:09:36.296997"
     },
     {
-      "title": "Is ON Semiconductor (ON) Overvalued After Its New EV Wins?",
-      "url": "https://news.google.com/read/CBMizwFBVV95cUxQS2RRTUlocXh3U2x3TGJTQk9KVTRrWFBLSnB4Z1J5NFNNRkRDejlMQVZHanU0NXRZOWprTmQ0OHVKdjVLb2dIUl9ZOFZEb243N3FnSG03MzZnYkJ3M0tmWlVWQ2FkOURKeUQyWlk1WGJBZEpKTW5WX2hwc01GQXdidTRkT0JtWnNMWnVNSm8wRF9NRVFXdzZ6TUNzOWF5X0RlSUxjYVJUMm9KSVZUTHFZUDJZbW9maFg3Y2txaTI5WFpMb3IxRWFYOHJCOUlhd0HSAdQBQVVfeXFMTVlMT09VSFpieHFLY2MzMXpENlZleERJOUs5TDFFVlRGSnVMNzc3enNpZGstODdpeWJ2OEZFR2s2ZlVwMHhJYUx2TjVxcllKRnpvazN1UzA2ZDBsbzAxdTlkMDVOd3FCOG9mbEdSeG5qemlERW9pM0dtbnVGLThiYkswUWk3TjdMRDFNeXFEQTdlM0x3amNFcm1kOW5Nd1VkRFZjd0pZUVBCdDJwU1FabTJvSFpiTm1QS1Y5eEdwNDZSR2pCXzJHTDlpVlBHSGFaOEdjLUo?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Elmos Semiconductor (XTRA:ELG) Stock Looks Overvalued On Its Cash Flow Outlook",
+      "url": "https://news.google.com/read/CBMioAFBVV95cUxQc3djdUVoN2NYbHJjTXJ3NlNXSlp1NS1jNHZqeS1NWFJzSWFMSGZiTXdSMnVmTXBZOUhQVEo0ejNNRWQzMnQzZ2l3TzRSQkhSUkI4WGZFaF9vZWJ5ZEs0SWNBd3pTT1NyLXI4M3pmNDE3RkJFTEFGWmZtVThkR0JXeFd6UUJkTXdtN0preVpBTWtzbUFfUGdKZWhoY3hUYTY5?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T18:10:07Z",
-      "crawled_at": "2026-12-04T21:23:27.564314"
-    },
-    {
-      "title": "5 Top AI Semiconductor Stocks to Buy for 2027",
-      "url": "https://news.google.com/read/CBMikgFBVV95cUxOT1gxalp0MHFuR19PWkRjdjJMXzRvNjd2cjI0bGE2WFpaaFg2ak0yUkVwQllGOXdSR3pzSEFyWHViakFTaHBXaG9VV24xNFRjN2MwLWpLaGxiOUpmSDFSWktQQ21HUFMzaVhBQ2V2bjY0cUsza3NmNWZhekU0QzB2aFp2UnA0RG16MkN1R0NDdmJZQQ?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T20:06:02Z",
-      "crawled_at": "2026-12-04T21:23:27.564426"
-    },
-    {
-      "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project",
-      "url": "https://news.google.com/read/CBMimAJBVV95cUxONUQ4YUI5WXcwbnlhdkxoLUQxV1Vfc3lScW1RNlJFZnZuY2Q2UmFqakdlTnFEM1lTalhhX2VRLWF2eGdEbkVWMXdtbTU1MnJFUnpaLWUwc0tUUWhzcGQ5UDBtaFNiSEJJcVlBTFdQZVVRYlZzMWp1dkFqNEFtZ2s3T3Z0d25ySWNEYnpNNUI2MzlCMDd6YWNhWU9rVi1sekRac2tVeTBPT0lYSUlmNEp6SWRlaExXZ3ZVWEdSb1VPMl85UUtpVjZMeWxNcXc3Vy1JSFA1blJjanNZb3o1UTdXdHp3N2JWcGdSeVRIU0pGdWpBWWxIYXloeUlYc2wyUVNzOHVpZEMxZlBtS211VHFvNmVoUU42bnla?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-02T16:39:00Z",
-      "crawled_at": "2026-12-04T21:23:27.564518"
-    },
-    {
-      "title": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
-      "url": "https://news.google.com/read/CBMisgFBVV95cUxPWks5ODJJM2hxTlR4NlRCWHpCay1ZOVk0dXZpTUZkYnJVZ0N3Z3R6bUtEWkpqbVEzZkVhVDRMQWV4NUh4cm03SEh3dVlWZERZUHk5S1l4QVhlMmdmYXN4bGlJcm4zbDBJNjhzbkR0S2dWV0RrRHpSYTMtV01Uc3A0dUN1ZUlGLVU1dFRod3JiV29VSU8wNk1LNVdCS3RBUG9sREk0WnVVOTZRNGpLV09Nb3JB?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Design NewsMore",
-      "published_at": "2026-12-04T07:37:44Z",
-      "crawled_at": "2026-12-04T21:23:27.564591"
-    },
-    {
-      "title": "SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026",
-      "url": "https://news.google.com/read/CBMikAFBVV95cUxPRGRZck85cllfRk8yYlFCMlA3QThtT2NMc3lYQkVBdmdnMGJLRmt5VXcya0g5OFRoejFvcUxpbW5QV29KZVZyR1hhS2V5ZGFSUjVYN24wZ2V3SWhXVDkxYkY5dkxGUS0tRWJMSDJ1X2Vlc1NCc0thZ3Z2VzB0LVViN29iRTRTNzBnMk04clZ1bGY?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "EE Times AsiaMore",
-      "published_at": "2026-12-04T01:54:38Z",
-      "crawled_at": "2026-12-04T21:23:27.564667"
-    },
-    {
-      "title": "Bridging the Gap Between Industry and Academia to Scale India’s Semiconductor Capabilities",
-      "url": "https://news.google.com/read/CBMiswFBVV95cUxNanZlT0xGb292emVKNTRFV0I0bWtvRXZSY1VaNVc1MXF2Z3l6a0EyMzY3OFhRdS0wSTFUR3k5d0R1RkRNaWFtQ0oxTXZULVYyVXJlMUFhemVmaGRLbWdyMDRFVXNfbG9Yb0tLYWkzUU5CY3hNRTV0VVU2M2ZGTFh2QkNHMDQwaDlheEJIV0RUM09hd0tKWUhiSkJOUEZpY2dheXJYTmNMWERNNTRBLU9NRHJCcw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "ELE TimesMore",
-      "published_at": "2026-12-04T09:14:59Z",
-      "crawled_at": "2026-12-04T21:23:27.564743"
-    },
-    {
-      "title": "Nikkei Falls Below 60,000 for First Time in a Week as Semiconductor Stocks Sold on Reports of OpenAI Struggles — BigGo Finance",
-      "url": "https://news.google.com/read/CBMidkFVX3lxTE84WHBtUEJBSEVHeDBSemRCZkJ3SmhSMDBqakdBUktncDlxMVJhT1V2bm85cjF5VDcwSEkxdFdGNWpJbllJc21NUWpDUGU1bVFzX09EbU1rQzVwLVFpZDlOWkQ4MU9sVlU2RF9Db2x1YVJoQTFPeXc?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T07:56:00Z",
-      "crawled_at": "2026-12-04T21:23:27.564833"
-    },
-    {
-      "title": "Jordan signs South Korean deal to produce semiconductor-grade silicon",
-      "url": "https://news.google.com/read/CBMisAFBVV95cUxOd3l4aEYxdmluYjk3bFd6akR1dFlaWEx6V1BDczBsYUkxc2ZZTWFVWTdkcW1KaEQ2ei1rS2ViQW9FTVo5cXo5LWxuUG85b241VWdReVJEa2ZEejB3b1lzQThFV0tKMlI5OENDUkQtOV9wZWd2RFFmUmZYc2dUN1ZEVTV5bUE0YmtrMFVnRnU1V3lpTFJybzB6azZoVW1WTEhpUVdXZ0ZzcU16MkJ6SVN0Ug?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Arab NewsMore",
-      "published_at": "2026-12-03T11:47:58Z",
-      "crawled_at": "2026-12-04T21:23:27.564908"
-    },
-    {
-      "title": "Fractilia Partners with Hitachi High-Tech to Advance Accurate Stochastics Measurement for High-Volume Semiconductor Manufacturing",
-      "url": "https://news.google.com/read/CBMilAJBVV95cUxPdDhNeGhRRkdLeFgtaFczbVU4LUtVNVdhM1ktby1tUzUtdVdMb1I4d29hWXRtNXFpRlZqdlM4QU8yVUFfbGIyazhhamx3WWVtTVprQ3Y0RXcxZWt1VEc2dzMtaXZ3cWNISUNYbUdFM2J2Tk1mSHpna1o3bVh6UDR4TnJsRDlMc1U1TGxMeVVETkx1S2ZEN2w0czkySklSYXFMa2FMdlRYLWx6NmtEQjdMSWE5V0MxQXBuQWVBcmhNMEt4WmxyeFdNaXVtVWZHdks3N3BzdlhGMkxBRWQ4dWJ4c0h5QUJSV3k5d2VXbUxtMGN5SFQwTzUyTThhb1ZtVDA1M1BxSFplNWdXSXI1ZjBkYVZialc?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Business WireMore",
-      "published_at": "2026-12-03T16:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.564985"
-    },
-    {
-      "title": "Using Next-generation Semiconductor-packaging Material \"FPIM Series,\" Taiyo Holdings Successfully Forms RDLs with 500-nm CD on 12-inch Wafer for First Time",
-      "url": "https://news.google.com/read/CBMiuAJBVV95cUxNbTUxTWtQVTFjdXRoc1dfRnBoMV9jaDdSa0pZZE9kZWFYWjRzRkptMXVHRWYydG1pallINXhzNlZJNS1jM2NvekRla3g2dURsREVySFc2OWFHOVl1VFpmSmxIN2JkZXMxcmhjT0N0b25oNEVYcy1mbWVwbDRhckc5UmRGTS1nQ0xJaWJDdjNkbUpnNVB0eHVPeVh5bElLUnB1SWtUeXEtRndKNm9KU2pCekt0Mjh0Wkd6UzY4TXQta0I5WWRFQUk3SHViMzBxNnB4blJUUzhxREI3MDZXcHAxMzdBR1VyMi1pZ1dBRXRXVHkxNDUyVUhJeHJ5ZThsSlFXT3ltODFqVXJPVUJ5ZmJWMDVuTVRwcW1acHZKT3ExN1R3T2EtR3FuSXN5cFhlclVNWHByTldabE4?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T07:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.565093"
-    },
-    {
-      "title": "Semiconductor Rebound Broadens Beyond Mega-Cap AI Leaders—But It's Still a Recovery Rally",
-      "url": "https://news.google.com/read/CBMi1gFBVV95cUxNSkJtTGFQNE0zdmM1Rl93NHJTZ1l2V0JESmtxeVFLWlZyUlJoa2FUU2JqXzJ1U3hva2xxNWhzTS1FV21DMTNlSnVqU3dQVm9udjFwTDBlM0N3NFJPd0luazF6OEo2TnBGZEtPb3lJVHlHTFU2dkZqR3Zpbkw2NEdxbEZGdXBUeGxDQUktSGhXcXhyVTZzU0FoLUlhZlJTX25XZUxDbW5JU2dlZC1LQTFJLXhnTVJSVEh0U3E1S1RQY1otZHBoUlpOMUktT2FvOGNNNFlyS1V3?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T13:36:02Z",
-      "crawled_at": "2026-12-04T21:23:27.565188"
-    },
-    {
-      "title": "US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000; Anthropic Rises 8%, SanDisk Surges 12%",
-      "url": "https://news.google.com/read/CBMi0wFBVV95cUxPZ2dWOHJEaEtfdThqNlpaNWlRTW1YVkxvTUtMU2drUEIwRDVoczUtdVdwTmQtRWpOYkVTTk4wcXdCdlp1em9uU3QxVW1OS3BUQ3AtNEhwWHdwN1hRVVpTZTRnWElmSERGbUp1czBUazVKbUJjdmtSUkk0Wk1DSW1FMGVWZ3RHdUhvckxjckZKM25kT195OUY1MXpUdmNMbFpuWUNSdzdFSkdUOXZSbTRSTGlyQk1xS0hyTnREblRSb2RqUGJnTjFDcDktcTNaeFN6bjB3?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T21:22:58Z",
-      "crawled_at": "2026-12-04T21:23:27.565283"
-    },
-    {
-      "title": "Global Research Selection | Goldman Sachs' 2027 Semiconductor Outlook: AI Investment Has Not Peaked; Equipment Sector Poised to Lead",
-      "url": "https://news.google.com/read/CBMiwgFBVV95cUxQams2cnJFc3dwWXd2dDJFck94SHlmLVVJcUlxcUJLNW5FX2pwYi1YUU1FczNsUTF5OUZkMVNsd1FNcVpFNFVuc2NfOEhuTGYtRmZlSHIzZzF0TDA3QTZQNFRsbjMxR2lobVZsTC04SjJKSXFOTFF0Mmo2QWVCZ3lHZG8zTUc4Q0UxOG9mWkpSaFpiaFBIdVB3Q1dSNVVFck9DZHNmM2g0U1YzTDZfTjRZa3JRY0NPd0lYSnJyT1l6RXBmZw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T12:06:22Z",
-      "crawled_at": "2026-12-04T21:23:27.565392"
-    },
-    {
-      "title": "Review finds advanced semiconductor heterojunctions improve pharmaceutical wastewater mineralisation and detoxification",
-      "url": "https://news.google.com/read/CBMi3AFBVV95cUxOSmNYd2JKdGszWHBCbUlkZWEwN1lmUXp4WmllQUktWGpQRm5TMTlBLTR2eXhRaGY0Z2ZHVThhaEdpcDczMU5ncThENEFpMXNmb0pZUmJSXzhOZzRaZ3VheXlYUmd2MGpEbGgyUGN1RVlNajhTNUZFLXBLYXJkU3o1UG42eHlLZkNGUjNxS0ZoSVVUeTRhMk5hWTZJWlEzVGNqTkpvS29rZUs0VjVQZk03NkhGZTJ2RC0tLTQycm93Wi03b2lvR0E2U1pWSkFVX1J4eUdQa2ZoR01pNVJF?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-03T19:58:05Z",
-      "crawled_at": "2026-12-04T21:23:27.565490"
-    },
-    {
-      "title": "US Stocks Diverge: Dow Ends Seven-Day Winning Streak, Semiconductor Index Surges Nearly 4%, Lattice Semiconductor Jumps 18% — BigGo Finance",
-      "url": "https://news.google.com/read/CBMidkFVX3lxTE1VQWZuRld4MEpyMUpxbWtHMDBtMngyVDdsZ1d6elA2TUxrSWN4emRYSHRIbXFRbzJFeElwOTRTUTZqdmFkT0FKTlFhT1lfVHhocmt3WUZ5NmVNWWE0dmpYdnAtUVRXd1F1bFZlbnhQMGNfMlBvOVE?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T02:55:00Z",
-      "crawled_at": "2026-12-04T21:23:27.565585"
+      "published_at": "2026-12-05T13:14:58Z",
+      "crawled_at": "2026-12-05T21:09:36.297168"
     },
     {
       "title": "TSMC continues site search after Longtan expansion approved",
       "url": "https://news.google.com/read/CBMidkFVX3lxTE1lQUJRekJFbmlfbVR6ZnJLeGw4d29GQnpHdlJUZUVuUGZLSG44dHpDaWIxa1JhQWlDTkxNalJZRWo2bm9BeUh4RGpUM29QSDhublJxaVA1TkMtNUZmblJkNWViR1RJalp2UndCSENaTXRYektYLUE?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Taipei TimesMore",
       "published_at": "2026-12-04T16:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.565660"
+      "crawled_at": "2026-12-05T21:09:36.297299"
     },
     {
-      "title": "AI Boom to Drive South Korea’s Semiconductor Exports Toward $600 Billion in 2027",
-      "url": "https://news.google.com/read/CBMidEFVX3lxTE9UdUxaWUZXb3hIMHhBaVBMUDduREZWNVJTWTNvMHhuLVZIRnZoNlY0YXBKdVppcVhRVGZBRnpWVy1YNFd3dHBkY19jZ3lMNkdHY3BmdEJlWWFJNlZ2UVhZenlSWndPcDFSNUNaWDgxejEybm5X?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "BusinesskoreaMore",
-      "published_at": "2026-12-04T03:15:59Z",
-      "crawled_at": "2026-12-04T21:23:27.565737"
-    },
-    {
-      "title": "Semiconductor equipment names led declines last night, with…",
-      "url": "https://news.google.com/read/CBMiW0FVX3lxTE1UOEU3eVp3SEQwaVBhUnB2eThPOFY3T0pGT2JHeG8tTlBQTFJzWUJEeGxVOGQ4YWVYTzBISWNvQUZBT3pGVDNDVDhWbDBwWWpoM0RtTV9kaVhfYm8?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027",
+      "url": "https://news.google.com/read/CBMitAFBVV95cUxQdjFvVUotNHB1LV9SWkdNbnV3UWdhOXUtNG41bTZlc1U3SElwcVNYZFFhbFpTVUh4aVJOYVZiVVoxSV9RZ3hfOTV3LTJEcE51Uzc4QWk3OWZRbFV6TU5jQVAyT1RoZlJocUZQMTVLZU0zOS1icV9uZUxPS2FaNlFwSkRsZ1g0YXphUjh5TXZQeUE0bzN2eHZTNVhFQkpON1drbkJhb196d2kyNEtEUDlUQnBsX2c?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T08:10:39Z",
-      "crawled_at": "2026-12-04T21:23:27.565830"
+      "published_at": "2026-12-03T10:19:02Z",
+      "crawled_at": "2026-12-05T21:09:36.297462"
     },
     {
-      "title": "This Little-Known Semiconductor Company Could Be Sitting on a Gold Mine",
-      "url": "https://news.google.com/read/CBMitgFBVV95cUxNWGtMOEJ5TjhqTjdoWmVHak5VUGZxaXhPT1FNWnlJdFFqNlRoajRvOHdDbzh5ZC02b3pxTjkyT1hFSl9sa1k0TFVYRGUyWnBLUHhOczZDVHJVRnB0bVRBTDNhRkpYZmtvOV8wd0hvdjh4MnF6aV9SNkZucGV6UkZ6SzNTRjlCeFhBbmFWZ1BxVURsOS1SNE1GQVZsSldrUVljMU1CV1FXMk5XUHlhNjJHWUU4UmVpQQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Samsung, SK hynix Executives Receive Korea's Highest Industrial Honor",
+      "url": "https://news.google.com/read/CBMiZ0FVX3lxTE1rU25RTGtCN3RPb2tRZXpXSXdKU0xGV2l0aFAxUVpaak5ZUEY5UnRZSkFtLUdGamdTclJHamRZcUNWRXpkWnAwWTFVRU1IVER3RFV1OWF0dHFybWxldm0yTU9PNnpvZHM?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-03T17:33:00Z",
-      "crawled_at": "2026-12-04T21:23:27.565928"
+      "published_at": "2026-12-05T13:17:15Z",
+      "crawled_at": "2026-12-05T21:09:36.297631"
     },
     {
-      "title": "U.S. considers fresh round of tariffs on semiconductors, report says",
-      "url": "https://news.google.com/read/CBMieEFVX3lxTE1ZbEtsZDlYNTdIVUYxVllfejNWRHd3QTVQdk95N2owMGVGU1FGOHJqczQtY3ItZ1RPcUYyMkFyOG5aWUt6WjF1bzE5amd3QVJyWEZaREFGbi1oUEJFZl9odG5RS2xWRl9hREtEbkRKVTZjbWVpeXBLSNIBfkFVX3lxTE1UTlVnRGphd2ljM01TbWc0a0FtdUJtdjFjdFdtZXpyNEJMb29QcWtpODBWZzcwWk41QTVaTGRpQUI3N1FjeUVrZGoyWk1YNWJnR1lQTFpwOFpQMk9xMVNwdXMzd3Y5MUVLbHRoWHJHTnBTRDAzSDNNdHR0MEh5Zw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "CNBCMore",
-      "published_at": "2026-08-27T07:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.566004"
-    },
-    {
-      "title": "Scaling two-dimensional semiconductor nanoribbons for high-performance electronics",
-      "url": "https://news.google.com/read/CBMiX0FVX3lxTE1yRlFjM0RiNnM2LVU1SVBELWszWUFqVE5od2VRNXNpR29zMC1KRjNxY3kwVTBON0hvdW9IdHI5UXBKcGtPa1RlbmtVX2JlbnhjOTd4MmIxeUZtSmdnT3Z3?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "ON Semiconductor Corp. stock outperforms competitors despite losses on the day",
+      "url": "https://news.google.com/read/CBMi0wFBVV95cUxPamVROVJSdzAyczY5QkhBby1WVkg5cTJxMjdOYmdqZl95WHA0X0tkYVNaWDNRVG50VXdNNTVqREktd3ZfdE9kci01bkNQekZnZ3h1TWVSNTFLcHltWXVxWml4UU5zYmloNUFhRURVeUR2Y0pxbWVkaFJfUzBfVTdJQnBaNzdyTlpuOE5VWlQyejJ2WUI3XzFCWEFlbkVLV0lJZGh5TWIzY3JLZ2VWXzZmOWd3VTJPWkJWdGRpNHlOaHNWWjF5emsxTWJWVjlFNXdFX0JN?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-06-10T07:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.566103"
+      "published_at": "2026-12-04T21:30:00Z",
+      "crawled_at": "2026-12-05T21:09:36.297793"
     },
     {
-      "title": "How Broadcom Stacks Up Against NVIDIA And Micron Technology, And The Rest Of The Semiconductors & Semicon",
-      "url": "https://news.google.com/read/CBMi_wFBVV95cUxPR2RGcmdCMlpOMC1lQjhxTHEyNVM5aEZYZDFvLWxydFl6b09XTGVVOV92a3I2MFNkc1piT29Hb1ZiM1M3OE5INjQ2VDNtaG04VndjbGp2ZWdiR0VHVjZUWFFyY3YwdjZsUndWUGJGU256cXhEUTFEeHQ3cC16dXhzVDFvOTNQV0lmS0d1SzdMWjgzNFVkbW5MSG11cGZMMXluMV9nNFMzOVJxbmhlUnpzcWU1LUlRNEhWeTFjVzRLa21vc3hKTjlRbUloRXFPQmFpYi1mdTRxOGtkOXo4ZnRieGFxbTBUTnYzbWRNR05ycGtGM2UwRWV1SWNwS3p1UlU?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Trump celebrates expansion of Phoenix semiconductor manufacturer",
+      "url": "https://news.google.com/read/CBMiwgFBVV95cUxPQnZ0d29LMHFfRHlEbVJ6OGs2YzBKakl0d2FOZ013ZGpwUUw3S2RBS21Hd0VUZ0F6Z19MY2JzZ01KUkN3X01ZQTFhZUtiSVJMb3RnWjZqbG1zOTZqZHZXclNITkdJS0w5aXA4Wk9LeDZmWE5mZ1RfQ200b1ZjZ3FaWEtsZ19VVFR3aFBjV1o3Wjd1YmJQOXlpN3JPdDkxY1dDVjZyYVNTM0tseHNQX3N3V2dCRm0wczhvOVBodFdJTzlldw?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T14:30:39Z",
-      "crawled_at": "2026-12-04T21:23:27.566196"
+      "published_at": "2026-12-05T02:33:13Z",
+      "crawled_at": "2026-12-05T21:09:36.297977"
     },
     {
-      "title": "[Opening Market] KOSPI Tops 5,680 on Semiconductor Rally",
-      "url": "https://news.google.com/read/CBMidEFVX3lxTE45bkRwZ1hTNHYxU19DajJsMmxvVVMxOFJ5a3ljUzNqS3U1QW9OUHFOMmZOelZaWEFUam8yak1RZEhyQVBNMVZHMEhCeHlzRnhsdjA5bjZKdjRBQ2p1SVRKOW1pYmk3MVBZWDFlMEJiX3UtSzJ5?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "BusinesskoreaMore",
-      "published_at": "2026-12-04T05:28:00Z",
-      "crawled_at": "2026-12-04T21:23:27.566272"
-    },
-    {
-      "title": "Marvell (MRVL) Shares Fall 7% as Semiconductor Stocks Pull Back",
-      "url": "https://news.google.com/read/CBMioAFBVV95cUxPR3A2d3VjZFdqOHduMzVJRDhidy1zZHRQcm42VWpJUWdhU3RCZzNGV1JhVjJxdFdaazJaWFlMRVkwOXJDS2lBZEIzRWxVbkkzMjdhYTNqS1BRZmFXSzJDd3VnRmNqMU5zT0NNN29MQzV1dWd3ZkJaeHV5RFZ4MlRPeHFFdkJxbkl4MjhKNkVOaUJneTRLU21TYkNPeGxFVDln?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Sapien Semiconductors Wins $10 Million Export Tower",
+      "url": "https://news.google.com/read/CBMiZ0FVX3lxTE16TkwtZDdHS3FzMHp0WDJLeWNZblVxaW5RWEdXUDM3WEIzaWU3MUZRX1VBOEFobXY3bE1SR0Qyb2tpNnZpdTFmTnpFT0JxMV9Rd2JzZDEwUWJpWE05VEZDTGlPUDdnYzA?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T16:45:42Z",
-      "crawled_at": "2026-12-04T21:23:27.566384"
+      "published_at": "2026-12-05T13:17:15Z",
+      "crawled_at": "2026-12-05T21:09:36.298150"
     },
     {
-      "title": "Semiconductor market to remain solid ‘at least through next year,’ South Korea finance minister says",
-      "url": "https://news.google.com/read/CBMijAFBVV95cUxPZXhtaE1RUk5kMDU2aUdhQThmY1M1bzNaRmNYbDhMZGZsZ005eHVZWU1zM19WVHR5djJKcVIzVTFIZWpMMkZ0THljQXdmZTA4dU9nZms3OFhpd2IwdlVndGZzM3RkVlk5MXJLdmtNVDNZOHRKejNIbzVfaWJoUThhSTZyQm1WRng2blVuR9IBkgFBVV95cUxNazg5ZWV5amlrcnpLZkZnaDd5SjZsSmdXbVBEQVFfYUdZdUIzX20wbHJMNk9JRWtjZkhqRk8xZlpvenVvNGtoRWVHU3ZhMk1PZE1lOXBjZDFoNjY5cDFaOFpOd2Q3SkdxWXFLVHhUSUNqdDhJeGxWRkhwRXpoTnNiZVU3eGZiSzRFb1BZWEJiSVU5Zw?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "CNBCMore",
-      "published_at": "2026-10-17T07:00:00Z",
-      "crawled_at": "2026-12-04T21:23:27.566465"
+      "title": "Taiwan clears TSMC's $1.88B investment in Kumamoto image-sensor JV with Sony",
+      "url": "https://news.google.com/read/CBMimgFBVV95cUxOdl9DamVnckh3aTFkS1IzREMwS2VjaklaMlpKTXRFRERPM0VWOXlhQ1R5X21sQ0R2S0xLT3dKTXk4RDM1WENyaURRY3FZMXJHb0IyRVNsRmQ1UmdFY0g3elRJaG13WnRWMllMSi05NlVfSzg5TWFGN1A0OVU0ZzJIRm45UGkwbjhCZkNidUFWMTlydEFEOHVwZXRB?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T13:26:59Z",
+      "crawled_at": "2026-12-05T21:09:36.298314"
+    },
+    {
+      "title": "NXP Semiconductors N.V. (NXPI) Stock Forecasts",
+      "url": "https://news.google.com/read/CBMijAFBVV95cUxQTnBmLXpiRWFpdkpuQjVIRm5pNXBvemRCZHNXMFU2SGRxUUtOeE1pZi1kNkw0M3pkQkx6NHVWQ2tvbjhPZW5kV2JmZVBXTUxJaUR4NEZFNTdUZmNFMlZramZ3Sjd0YVJBU2ZkTk5sYnlYR0REY3hZbnVsaUthUmJLUzdubDVHMFFiSHJJeQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T04:31:45Z",
+      "crawled_at": "2026-12-05T21:09:36.298479"
+    },
+    {
+      "title": "Friday Sector Laggards: Semiconductors, Electronic Equipment & Products",
+      "url": "https://news.google.com/read/CBMiowFBVV95cUxNUWtVTTFlNFI2QkRTLXpuMUJ3RGYwWEhXZVRtdEM4ZVNjV1hoLW9tRGotd2ctcHNNMEthZm9xNEpzWGRGdEhYRVNQdHlNRXBsUmU0MUZPQkRvNnFlaEhxMVpOYXVmZlZVZS1TMXpzZ0plR2VWZFRUY3hiMVVUa25WVmo1Tkhlbi1MZE5pX0xES1FoMkJDNjNyckRDRmlUZVJMYzJB?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T16:59:00Z",
+      "crawled_at": "2026-12-05T21:09:36.298652"
+    },
+    {
+      "title": "Semiconductor IP Leaders: Arm, Synopsys and Cadence Ranked by Share",
+      "url": "https://news.google.com/read/CBMiekFVX3lxTE0tZjFLbFl3Y2NmRi1La0ZPd1p0ZjlkNnJ1SGhPZ09heE1nQmRXTjlYSEh4cGRzVkdHS3hQRWQ0Z1JCMlZMRDl4NjlYUF85X1RDd0UzN0RrNy1zQmRhYVMycTZwRkVBclkyTE55WE5SdnNwSFRNbDE0Znpn?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T10:23:48Z",
+      "crawled_at": "2026-12-05T21:09:36.298825"
+    },
+    {
+      "title": "Samsung Heavy Archives",
+      "url": "https://news.google.com/read/CBMiWkFVX3lxTE1ncnZfSE0yVlk3MEJldjl3c1JYSFFPUVAtWng1T3Rld3MwQnFoQnRpYzFTeFNYSTUzbFpfUmgwTFljUm1xdW9Ual9TODdlcG45UThZYXMyN3BiZw?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T10:45:15Z",
+      "crawled_at": "2026-12-05T21:09:36.299012"
+    },
+    {
+      "title": "ISC to Showcase Semiconductor Test Solutions at SEMICON Japan 2026",
+      "url": "https://news.google.com/read/CBMiZ0FVX3lxTFBFNzM4dTMtdFJTdDU3VzJ6Z0NIbzJsRXZmdFZLR3BZZHlZM3lKUnBSeFpZQlp5YzhGVEdnVUJhNVVxVlFad0ZuMmxBRURTblJVLTNxNXFLS2YxQ1hsZDkwQ2RocmlDT00?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T13:42:39Z",
+      "crawled_at": "2026-12-05T21:09:36.299181"
+    },
+    {
+      "title": "Top Semiconductor ETFs to Buy Before 2026 Ends",
+      "url": "https://news.google.com/read/CBMinAFBVV95cUxOZUp4SE5Jd0lXZVYzaWg4ZHhJajljWUNyTXc2a1Q4OFBCNk4xR1hCeWluM1FpbEt1YklxVkNlV1dRRVU4TU1EakxaSzRBSW9sYmw1OG43Q1RZVDJmLWpMa2syLVBGOEd4bkhDV0hPNXZnUkIyTldIbjdRNEFjell1bnpuOXlfWTJRMlpzYU1nUnBfbjR3bTR0eXd4MHo?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-03T11:53:00Z",
+      "crawled_at": "2026-12-05T21:09:36.299353"
+    },
+    {
+      "title": "AI Demand And Auto Wins Could Change The Case For ON Semiconductor Stock",
+      "url": "https://news.google.com/read/CBMi1gFBVV95cUxPa05wMVU3QWlLbWFHbzhuMGFLczZyRGVkYzZVVXhiVDczTkpnT25vR05nZnNSQndmdkJMaHBxc0xKWktUdzZITFFvdmlXMGxiR012ZkYzdXNBY09QQ1A1cjNCVTl0SklQSVNSXzNsUW5sS05zS0RzNGw4UHExUFo2SW5aa3VmMmFhZTlEYzlfaUdqQkZseVhNX3V3UVhQSDBLbEhhXzNQRkZEUWNhNzJ6d0NOS1B0N3A3SG1DQzA3VGRMd29lYkJMTzFNZElSbXRSVGF4S2d30gHbAUFVX3lxTFBScXNaUlMydUdkQkdfSVFadDB6UVJHQkNLYVpHWGcyM0F3TmR3eXZQTVNjUzY2VzhIcHkzckRXNEhHdmJpREdRZGlZNGtXdWF3YmVnTWxUZHBUbTRlOGNsVTJBVDA2WTJXWWpEYTFTYmtLUWdqazc5eWNmQ2gxTlhBTHhZZGFuQTdjTWFJOV9pTU5EakpHSWNsWEFwUWdjc1IwYkJlWlNZdkp1bWdiYnhHYkpHSDhzRkhLUDdiTUw2SVZsNDg0dkpWUy0xRUtsMGZZalR6RFhQdHBSUQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T07:08:48Z",
+      "crawled_at": "2026-12-05T21:09:36.299520"
+    },
+    {
+      "title": "Taiwanese Semiconductor Manufacturing Company (TSMC), in Phoenix | Business | The Daily News",
+      "url": "https://news.google.com/read/CBMi7AFBVV95cUxOZXRaRmEwWW8tSXZEMEFkNzJQcTgteXpPWjhkdy1UTjdCdS1Qam1WQzQtY09SWW14SmpQeWFzb2s0OE1XVUdhVC1RMFVRVU4yNXRtSnRqaEJLdWw2T2d0cWlnTWtYaWltSWdvaFl0QW1qd3NYMFFmbDFQMThfbzB1QTdnMXVwcm40MDdobWxjTkVhbVloWWI5NDVwYVY1TnhZSFViTlc0RE1hWlZTcF9WZnNqcE9OZ3cwVjExZzRvQWhGeDM4aEhMM2xyckwwd1ZzMG92eUNkLTdKcWk0WWNjbEpYb1dtTHdBYUxuNA?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "The Daily News | Texas' Oldest NewspaperMore",
+      "published_at": "2026-12-04T11:39:45Z",
+      "crawled_at": "2026-12-05T21:09:36.299653"
+    },
+    {
+      "title": "Fluorinated semiconductor could help organic electronics withstand exposure to air",
+      "url": "https://news.google.com/read/CBMirAFBVV95cUxOTERZUHl3XzVQZDViTkVLQmFiLXFqODZYMk04MEw3TkpIRDBtUS12SV9EZzlCNjk0UGd4RUJSVW9JaW1vQWNwTXRVZkhjRlFmanVpb3VqbWw4b3F3YmNQcXRqREhabGVDWWd5OEhTNzN5ZlRlcVIzNmZDYVl0bEQtSmJvOXF6Qk9uZVZXeDY3QUgxTF80T3JXdEkybTRseGhVcnFTcFF1dy1DV3Fu?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T10:41:34Z",
+      "crawled_at": "2026-12-05T21:09:36.299822"
+    },
+    {
+      "title": "US Stocks Diverge on Thursday as Chip Stocks Lead Market, Philadelphia Semiconductor Index Reclaims 10,000; Anthropic Rises 8%, SanDisk Surges 12%",
+      "url": "https://news.google.com/read/CBMi0wFBVV95cUxPZ2dWOHJEaEtfdThqNlpaNWlRTW1YVkxvTUtMU2drUEIwRDVoczUtdVdwTmQtRWpOYkVTTk4wcXdCdlp1em9uU3QxVW1OS3BUQ3AtNEhwWHdwN1hRVVpTZTRnWElmSERGbUp1czBUazVKbUJjdmtSUkk0Wk1DSW1FMGVWZ3RHdUhvckxjckZKM25kT195OUY1MXpUdmNMbFpuWUNSdzdFSkdUOXZSbTRSTGlyQk1xS0hyTnREblRSb2RqUGJnTjFDcDktcTNaeFN6bjB3?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-03T21:22:58Z",
+      "crawled_at": "2026-12-05T21:09:36.300008"
+    },
+    {
+      "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
+      "url": "https://news.google.com/read/CBMirwFBVV95cUxPLTB1aXlLWUtmMUd3Q3pTX28yQ1ppVktZT2NXRFNFY1dCejhZYlVJMlhhekhmR1FwVVVjdHBxRWgzdWV4XzJBSjJfeXlzMi12bE9uNng0YXFuay1iR1dQTnhzMXNwMkRfWV8yNjExcElFZ0RoN1RBRlBtRTBvX3lUb3p2bHl2d0JPZndSREZZeTV6bDJXX0F2MGVUbG9pU2ZlYkVjTlBTUXhHXzd4d05Z?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T12:03:55Z",
+      "crawled_at": "2026-12-05T21:09:36.300176"
+    },
+    {
+      "title": "SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026",
+      "url": "https://news.google.com/read/CBMikAFBVV95cUxPRGRZck85cllfRk8yYlFCMlA3QThtT2NMc3lYQkVBdmdnMGJLRmt5VXcya0g5OFRoejFvcUxpbW5QV29KZVZyR1hhS2V5ZGFSUjVYN24wZ2V3SWhXVDkxYkY5dkxGUS0tRWJMSDJ1X2Vlc1NCc0thZ3Z2VzB0LVViN29iRTRTNzBnMk04clZ1bGY?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "EE Times AsiaMore",
+      "published_at": "2026-12-04T01:54:38Z",
+      "crawled_at": "2026-12-05T21:09:36.300309"
+    },
+    {
+      "title": "Shrinking the Growing Technical Workforce Gap: Key to SEMI Action",
+      "url": "https://news.google.com/read/CBMisgFBVV95cUxPWks5ODJJM2hxTlR4NlRCWHpCay1ZOVk0dXZpTUZkYnJVZ0N3Z3R6bUtEWkpqbVEzZkVhVDRMQWV4NUh4cm03SEh3dVlWZERZUHk5S1l4QVhlMmdmYXN4bGlJcm4zbDBJNjhzbkR0S2dWV0RrRHpSYTMtV01Uc3A0dUN1ZUlGLVU1dFRod3JiV29VSU8wNk1LNVdCS3RBUG9sREk0WnVVOTZRNGpLV09Nb3JB?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Design NewsMore",
+      "published_at": "2026-12-04T07:37:44Z",
+      "crawled_at": "2026-12-05T21:09:36.300441"
     },
     {
       "title": "EWY: An Appealing Alternative For A Semiconductor Recovery",
       "url": "https://news.google.com/read/CBMinAFBVV95cUxQY2JQTG1Kb3lFcVRpYUhGZXNjQ3NQbG1aV3FaVno2dDQyWjVXTWNCLWl1MGtfRVB5czZZb1hhUFNpV2p0Z3dmX0tLT2xqNDE0T1JaT3FNVWM0amgtcGRvd0Z2bjNTWG9sUEdKZzVleW91YmhJTHl0NkhpYnkzeXY3M3dxUWJSUHpxaXlMYTVJOTdwc21jc090U0tkcXE?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
       "published_at": "2026-12-03T19:50:00Z",
-      "crawled_at": "2026-12-04T21:23:27.566564"
+      "crawled_at": "2026-12-05T21:09:36.300606"
     },
     {
-      "title": "BofA Upgrades European Semiconductor Sector as AI Outlook Improves",
-      "url": "https://news.google.com/read/CBMiWEFVX3lxTE1qZzdfdW45bWtKeTVoaDRVVGx6ODh1QWlHWklKRDFHdFhvTjdTbUcwdVlSMHJJY3NpRnRicDBoTVVaRTY2UWVDUXozUEh5QWJHWDBvTWZrTV8?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Using Next-generation Semiconductor-packaging Material \"FPIM Series,\" Taiyo Holdings Successfully Forms RDLs with 500-nm CD on 12-inch Wafer for First Time",
+      "url": "https://news.google.com/read/CBMiuAJBVV95cUxNbTUxTWtQVTFjdXRoc1dfRnBoMV9jaDdSa0pZZE9kZWFYWjRzRkptMXVHRWYydG1pallINXhzNlZJNS1jM2NvekRla3g2dURsREVySFc2OWFHOVl1VFpmSmxIN2JkZXMxcmhjT0N0b25oNEVYcy1mbWVwbDRhckc5UmRGTS1nQ0xJaWJDdjNkbUpnNVB0eHVPeVh5bElLUnB1SWtUeXEtRndKNm9KU2pCekt0Mjh0Wkd6UzY4TXQta0I5WWRFQUk3SHViMzBxNnB4blJUUzhxREI3MDZXcHAxMzdBR1VyMi1pZ1dBRXRXVHkxNDUyVUhJeHJ5ZThsSlFXT3ltODFqVXJPVUJ5ZmJWMDVuTVRwcW1acHZKT3ExN1R3T2EtR3FuSXN5cFhlclVNWHByTldabE4?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T10:28:51Z",
-      "crawled_at": "2026-12-04T21:23:27.566672"
+      "published_at": "2026-12-04T07:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.300781"
     },
     {
-      "title": "Intel Begins Initial Mass Production Of 9-Reticle AI Semiconductor Packages After Completing HBM Certification With Samsung, SK Hynix And Micron",
-      "url": "https://news.google.com/read/CBMimAJBVV95cUxPUmlpbjNkX0RCZHhhdnNfR2VRdjEyajNaT0Y1OERYbFF3eWRwTGR1bnk1blJwN09jMkkyZXZta1R6RUR3ODU2alVwSDdEYmtsVjd2TGNHa3M1VXRlMWdZbXV1S0hrdWlnOUE0VGVaanBuV3NFUnI3S0ZYYXAwUXRJdW5yUlh6bnpIVkdPSEEwV0M3ck5ZZ1FDOGJ1OW83dHRydjFWTzVuNWtPMlVEM1ZvRE9ZWDZ2TVN4SHFGMFVzVUhMWE5mdUhhRmNCX0dlY2dSaDE2Mi1ldFFnWjRrZEVoYlpQaVptRVQ1cmlsMElocDNGa1RhVE12dXgxcmFUdmlQRm92V1JDeGpsUEtEVHBGc2FJd1RXOWNM?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T10:59:08Z",
-      "crawled_at": "2026-12-04T21:23:27.566767"
+      "title": "[Opening Market] KOSPI Tops 5,680 on Semiconductor Rally",
+      "url": "https://news.google.com/read/CBMidEFVX3lxTE45bkRwZ1hTNHYxU19DajJsMmxvVVMxOFJ5a3ljUzNqS3U1QW9OUHFOMmZOelZaWEFUam8yak1RZEhyQVBNMVZHMEhCeHlzRnhsdjA5bjZKdjRBQ2p1SVRKOW1pYmk3MVBZWDFlMEJiX3UtSzJ5?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "BusinesskoreaMore",
+      "published_at": "2026-12-04T05:28:00Z",
+      "crawled_at": "2026-12-05T21:09:36.300924"
     },
     {
-      "title": "Vietnam's semiconductor revenue projected to exceed 23 billion USD in 2026",
-      "url": "https://news.google.com/read/CBMitAFBVV95cUxPOUJrWjdrbHhoc05xLUtlSktyYUVIalpnOHVFZFBwMUpkdHp4a3Vrc2tabnN1eHhncld3SUxLSHJEQmV3bGtHalowc1FheWluUW5mNGNDSEJXS3Q1aXUzc3dKYjYtYVNaU3Q5MWVyQ0VaNlVOZDZiV292VzM1VzZjWE9uVlZkOE1HZlBRQTNiNFMyVmtRQ2FTYk01Y3NIb28xWGE4VXh3T0xjdjZvY1RhbDNCZjg?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "3 Semiconductor Stocks, 3 Different Opportunities: Micron, SanDisk, and Intel",
+      "url": "https://news.google.com/read/CBMiuAFBVV95cUxNakgtb18zZkkxMHVpVnYxTnVZWmRjUm9vMmpXa3A1ZmZvcE1CWVhYY2dfcUxSM0VubzdRM0M4VWx6RS1aSVVRNnFmVzAwQlVJRVNGMGVCY0F1Q0Q4R21xTjk4YjBoYWpoVUlxUTUxeGw4Y3FzM01UV2tsOFNZYmxoU3U3WGRXU3Z2V2V6OU1YYXJVSDJETmNXMF9wU0xYdGtHR1JZaVd6TFNIYWxDRndVaFdkak9UVENX?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T07:50:27Z",
-      "crawled_at": "2026-12-04T21:23:27.566864"
+      "published_at": "2026-12-04T14:33:00Z",
+      "crawled_at": "2026-12-05T21:09:36.301113"
     },
     {
-      "title": "'China Is the Biggest Fear': Korea's Semiconductor Edge Shows a Critical Weakness, Report Finds",
-      "url": "https://news.google.com/read/CBMiVEFVX3lxTE51NUttZTB6c3Z5bzFFN2swTFh6QjFwRTNVNVJOb1A1ZVhwREV4cldFRFh2UzJ0V09kQlJUcXNtS3BUMkhoVkd0ZHQ2Ujk1YU03NGNnOA?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Nvidia Quarterly Filing Reportedly Delayed; Philadelphia Semiconductor Index Plunges 6.4% in a Single Day as TSMC ADR Falls Below $360 — BigGo Finance",
+      "url": "https://news.google.com/read/CBMidkFVX3lxTE5rd2RCVWRiaGhlYTFTZlM4eEYxMkZoZzNNdHU3cTMyVmhEZG5qTmNtUVFQM2p6RmdiM1JvYnBfMGczWm4tNlRoQ1laSU1fMWZCN1dVZWZ1NGhMcEdPX2l6V3hqUUN6ZW44V25DUTYxY3pNMVkzb3c?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T11:18:21Z",
-      "crawled_at": "2026-12-04T21:23:27.566957"
+      "published_at": "2026-12-04T22:35:00Z",
+      "crawled_at": "2026-12-05T21:09:36.301280"
     },
     {
-      "title": "Anseong Mayor Kim Bora: \"SK hynix Semiconductor Wastewater to Be Rerouted to Hancheon\" - The Asia Business Daily",
-      "url": "https://news.google.com/read/CBMiZEFVX3lxTE9wRDBlWUNfQWx2T2VTMUdneGlTNlJNTy0tNGdYY3Npek16LUpkU29JWmxYYVhSM0J2cG1DSkFadzZOeFZqN1VzNkZodXh2MmJsem9HSkxVMVhzd2tKZ2g3ZDNlYnM?hl=en-US&gl=US&ceid=US%3Aen",
-      "source": "Google News",
-      "published_at": "2026-12-04T12:44:07Z",
-      "crawled_at": "2026-12-04T21:23:27.567052"
+      "title": "AI Boom to Drive South Korea's Semiconductor Exports Toward $600 Billion in 2027",
+      "url": "https://news.google.com/read/CBMidEFVX3lxTE9UdUxaWUZXb3hIMHhBaVBMUDduREZWNVJTWTNvMHhuLVZIRnZoNlY0YXBKdVppcVhRVGZBRnpWVy1YNFd3dHBkY19jZ3lMNkdHY3BmdEJlWWFJNlZ2UVhZenlSWndPcDFSNUNaWDgxejEybm5X?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "BusinesskoreaMore",
+      "published_at": "2026-12-04T03:15:59Z",
+      "crawled_at": "2026-12-05T21:09:36.301426"
     },
     {
-      "title": "Maxell to Double Semiconductor Process Tape Capacity at Kyoto Site by May 2027 — BigGo Finance",
-      "url": "https://news.google.com/read/CBMidkFVX3lxTE9JZlhPdUR5eU1Kak1MQ3AtcEgwY1FRRXJFWU9PUGNMZVNHdWExcXNiUXE5bUhtaWQxeTFYaml3dW9sYldvcUo1VmRhMUw5ZHRHaXpFLVpzdm82MWM1OHQxRzZIWDBkQTRyZ2ZtWkdTSktmc1BndkE?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Tesla's Semiconductor Ambitions: Why Chip Design May Be a Greater Risk Than Manufacturing",
+      "url": "https://news.google.com/read/CBMiggFBVV95cUxOQkRiNldOMnZudFpveG1JQXc0QnZJalNZQUlPZGFEUmY2bDZ6Mkx2ZXF2akJ3d3JJVDFoQmRvdUljbkEydEtENFBIVVNidnROWXJpWFMxN0F5TUpBQ0Rra1FMVi1Rc09vQWtiNFVORmhsbnVxcmlZTzlxSmZRSV95XzF3?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T00:35:00Z",
-      "crawled_at": "2026-12-04T21:23:27.567148"
+      "published_at": "2026-12-04T23:27:41Z",
+      "crawled_at": "2026-12-05T21:09:36.301594"
     },
     {
       "title": "Why is NXP Semiconductors stock down 4.4% today?",
       "url": "https://news.google.com/read/CBMimgFBVV95cUxOd2o3SUs3aG9wYjhaanRJRG92eUF0SWhYUHJUd0F5d09veWxyaG52OHlqWkpDQWI5bl8wRGNaNkcxZHlLYUVkdE1RNUFRYkRqVzM4dlh6QU1tbVVNNlhPUWJGRnd5VHJYMzBZRVBJNlBES1RQekVKUlU5MUVEX01DejgyMjZIOHk1T3l3cVBXTWFSTkxEenRIVEtn?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
       "published_at": "2026-12-04T16:46:37Z",
-      "crawled_at": "2026-12-04T21:23:27.567243"
+      "crawled_at": "2026-12-05T21:09:36.301767"
+    },
+    {
+      "title": "5 Semiconductor Stocks with Increasing Profit Margins",
+      "url": "https://news.google.com/read/CBMiwAFBVV95cUxOeUs4ZlVsTFpOVEJxeTBSZ2hXRldiTmFRRzcxcHR1a0hDV01pa1Vwc0JianNGNnVIb3VKdDdhaHM1VmdZN0E2QWh1ZWJQendiQ1hqRkFndmVIbGxDMGJCMkZRY0FiWUYzbmE3bjNvXzZlQng1SGs5TE1UVVQxVlJ2eEY4ZHhsZ0lrbmUxZ0s3TEJRbFpIQXNncHVleXN1QzFwMk9fY1hwbVNEaVYyUHNsal9iNzhrWi1qWXBLRUlTYXU?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T06:47:58Z",
+      "crawled_at": "2026-12-05T21:09:36.301949"
+    },
+    {
+      "title": "'China Is the Biggest Fear': Korea's Semiconductor Edge Shows a Critical Weakness, Report Finds",
+      "url": "https://news.google.com/read/CBMiVEFVX3lxTE51NUttZTB6c3Z5bzFFN2swTFh6QjFwRTNVNVJOb1A1ZVhwREV4cldFRFh2UzJ0V09kQlJUcXNtS3BUMkhoVkd0ZHQ2Ujk1YU03NGNnOA?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T11:18:21Z",
+      "crawled_at": "2026-12-05T21:09:36.302126"
+    },
+    {
+      "title": "U.S. considers fresh round of tariffs on semiconductors, report says",
+      "url": "https://news.google.com/read/CBMieEFVX3lxTE1ZbEtsZDlYNTdIVUYxVllfejNWRHd3QTVQdk95N2owMGVGU1FGOHJqczQtY3ItZ1RPcUYyMkFyOG5aWUt6WjF1bzE5amd3QVJyWEZaREFGbi1oUEJFZl9odG5RS2xWRl9hREtEbkRKVTZjbWVpeXBLSNIBfkFVX3lxTE1UTlVnRGphd2ljM01TbWc0a0FtdUJtdjFjdFdtZXpyNEJMb29QcWtpODBWZzcwWk41QTVaTGRpQUI3N1FjeUVrZGoyWk1YNWJnR1lQTFpwOFpQMk9xMVNwdXMzd3Y5MUVLbHRoWHJHTnBTRDAzSDNNdHR0MEh5Zw?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "CNBCMore",
+      "published_at": "2026-08-27T07:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.302259"
+    },
+    {
+      "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge",
+      "url": "https://news.google.com/read/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-03T17:00:10Z",
+      "crawled_at": "2026-12-05T21:09:36.302429"
+    },
+    {
+      "title": "Form CERT NXP Semiconductors N.V.",
+      "url": "https://news.google.com/read/CBMikwFBVV95cUxORE9LaExxOGVwTDhia0t5TGthZzhWdzhvbnVmMlFxWGJweFpSY3NxX1ZfdjFfRVJwV244cGxoUFJkUlYzaEU1akxNOWo2dzR2WnRTMG5rSXJReVA2NzFsUEpjMzFWRHVzNFRtdExSWHpIRXZCdjJJandCV21zSG90S0t0V0F6WHBQdVFYVkI3VUNkcDA?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T01:17:48Z",
+      "crawled_at": "2026-12-05T21:09:36.302601"
+    },
+    {
+      "title": "Nikkei Falls Below 60,000 for First Time in a Week as Semiconductor Stocks Sold on Reports of OpenAI Struggles — BigGo Finance",
+      "url": "https://news.google.com/read/CBMidkFVX3lxTE84WHBtUEJBSEVHeDBSemRCZkJ3SmhSMDBqakdBUktncDlxMVJhT1V2bm85cjF5VDcwSEkxdFdGNWpJbllJc21NUWpDUGU1bVFzX09EbU1rQzVwLVFpZDlOWkQ4MU9sVlU2RF9Db2x1YVJoQTFPeXc?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T07:56:00Z",
+      "crawled_at": "2026-12-05T21:09:36.302766"
+    },
+    {
+      "title": "Bank of America Global Quantitative Strategy Report: AI Theme Leads Earnings Revision Ratios, Semiconductor Fragility H…",
+      "url": "https://news.google.com/read/CBMi2gFBVV95cUxPYWExS0VxblM3cmo3ODEtMGhwcF9mTUQ4bmpIdnpBTzN1Q0Q2NDFjY0RidV9GSlVaUTJieXQzamZqbTZuaFgtOHZIZG5MUjVfNDhZY19ZaE9lU2dsMW5ObjhlcWpFdy1YdnUwelNqOEgwUF9OSkxWOGUwajUxZkFZUFhKc1lva0xWVU92Y0FWYjhZdFV6a0pSR3VKTHhwSWYySGtuNGNGaVBnWk9FeFNVS3FCc1RUNGNQcWtPd0hVOXdIOXhKV1V1N0pSblpmUnUzc0NtUXdTak1uQQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T14:48:11Z",
+      "crawled_at": "2026-12-05T21:09:36.302948"
+    },
+    {
+      "title": "Fujifilm Doubles Taiwan Semiconductor Materials Capacity With New Hsinchu Plant",
+      "url": "https://news.google.com/read/CBMitgFBVV95cUxOcjZQdFlXWkdDdmN5RFN2YWhYbU5uYWNaRm9saHYweVhGUlBYakc5ekRmdW85TTA4OHFGQmdDY0J5VU5tSUdnNmRLalNuaTNqN0VDcVNkY2Uwc1U4R2h2eWNhSzV5VlFWMDByZnFyX0Y0WHRWWTU3RXNsSkJMQXBhcTQ2cW51ek94U25wS2RyWnBNSmh3d05uSTZEdDNmZ256dGM5MEY2QjJabnB6bXVhZHJHYTNudw?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-03T13:58:21Z",
+      "crawled_at": "2026-12-05T21:09:36.303127"
+    },
+    {
+      "title": "CMC Magnetics Reports WIN Semiconductor Securities Acquisition",
+      "url": "https://news.google.com/read/CBMitAFBVV95cUxQaW1ycU8zMmluNm8wVkdLNHlwSi10VDRLZXlfSW4xaWJCWjg1VUF6YV9oRXJaVE9lMnNHcDZpTFZnLWdhOU5TM3Rpb3BZajVwUTJudWVCTkJWUVROQ29qWHJFOVZXNThvSEJ2YmNuRHJSMXJvQjQzWXkzNHJDMEFKVTRWd3dqdmVsRFBfNm5UdHE4Z0ZtdHJDd1RmZGRWQTVTMk01dmNaODFYTEVPTV9RTXJhZGI?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T09:30:01Z",
+      "crawled_at": "2026-12-05T21:09:36.303292"
+    },
+    {
+      "title": "Scaling two-dimensional semiconductor nanoribbons for high-performance electronics",
+      "url": "https://news.google.com/read/CBMiX0FVX3lxTE1yRlFjM0RiNnM2LVU1SVBELWszWUFqVE5od2VRNXNpR29zMC1KRjNxY3kwVTBON0hvdW9IdHI5UXBKcGtPa1RlbmtVX2JlbnhjOTd4MmIxeUZtSmdnT3Z3?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-06-10T07:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.303478"
+    },
+    {
+      "title": "China's Localization Drive in Semiconductors Gains Impetus from Allied Chip Export Controls",
+      "url": "https://news.google.com/read/CBMisgFBVV95cUxQNXNzbHRYUmVEM1dKejE1Zmtva3E1ZW9iSzNqREo0MjZFWnpDbXg3NmhxV3lDeGFXUlp2VjBTdU1LV0QyZmN1UjhHREpnUW9mRFpXQS1TR1dBRW03XzA1NVFpTWlTR1J4WjhrQXZpMG1Ia0hNb1M3VXBzeUctelFqbkN0blIxM3lwVXVVQWlFWGt6NGNfREpXZHg2QVlvYUFDTW94THFmd1BJQlgwMEpmb05B?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-03-24T07:00:00Z",
+      "crawled_at": "2026-12-05T21:09:36.303652"
+    },
+    {
+      "title": "Trump Says TSMC Will Build Another Semiconductor Plant in Texas",
+      "url": "https://news.google.com/read/CBMibkFVX3lxTFBlWUV5OXEtZEptNGo5SWVUNmZUMWN0akxsQUxHYVRJdjc5Qlh5TjNtY2lidm9OTnYtV0R2MHg3VGVsd25wT2lFbzNIYWpmakZPYW5LamVzajVUcHBZU0VhQXRDSGFpclpTN3AySkF3?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T16:41:55Z",
+      "crawled_at": "2026-12-05T21:09:36.303818"
+    },
+    {
+      "title": "Vietnam's semiconductor industry revenue projected to surpass 23 billion USD",
+      "url": "https://news.google.com/read/CBMiswFBVV95cUxOSXdtODA4a0w1TjVLcWtPTThlakpLMVk0S0NZNXYwU1V0Z2NtN2ZjYy1NalppSlQyVHJ5cE4wal8wSGZBSmxPTU5PSndrdkNGbjZPckRpV1p0cUhjdS1xMmxFb2h4cEdlT095Y1RrVXloVTNtQmFucmJhZVZ0MXJOOUZrdDBRd3JtNkZ3ZWVfc0ttTTExSEpsaFptSGI5RE9ndjdWaU5pMW1CMGxMajNjNUhIWQ?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T10:11:00Z",
+      "crawled_at": "2026-12-05T21:09:36.304018"
+    },
+    {
+      "title": "Dutch growth outlook: energy costs outweigh chip boom",
+      "url": "https://news.google.com/read/CBMiiAFBVV95cUxOZ21oVEVvSnZxdHhzU0s2d0RlU3B4ZXBsQzAzWTVRQzJwRkxyNGpZcFl5QXdYS3NNTTlRNnBBTUVsOHZ5cTk1ZF9fVHJNMkJZODEyM2psZVNGRVI2S1RIbFQwSHpieXozSk9aTWZtUG9KdHlCV0dJSEFJbzBSdEZBdjVuSVkyNFk2?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-04T12:51:39Z",
+      "crawled_at": "2026-12-05T21:09:36.304186"
+    },
+    {
+      "title": "Form 4 iShares Semiconductor ETF For: 5 December By Investing.com",
+      "url": "https://news.google.com/read/CBMirAFBVV95cUxQOGZONXAyOXlLM0NuMHI1SnVBMm56VWdZVUpWWGJ1dUZhbmdKOGwtajl5QWE3X1VBbHVXaG13UlZkTUxvMzJKdnFGb3laX3JxWVZtcXNhQ3l6a3RzcDhWbkhyZG1FcXJOQ3JQOXcyNEJhX09USnRwTy1pZ1JMYnZQQmh4aTNXSXZJS3I0cFdfTUNKQzVKM2FYekdxVjF0WjBKV2NwalphSERPbll4?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T16:16:00Z",
+      "crawled_at": "2026-12-05T21:09:36.304384"
+    },
+    {
+      "title": "Hua Hong Semiconductor Ltd. (1347): New Buy Recommendation for This Technology Giant",
+      "url": "https://news.google.com/read/CBMi8wFBVV95cUxQQ0U4Yk5UeXBKNnlySEVYWDFmLXV5UW9SaFR1NDZMZkZRMkRkV0JCX2x6bzRGeFc0V1JmeGFCVW1oRGpYSUllWUxfWW4zR29ZTHgzdlFwcFJib0Q3ZWN4QVIxQ2JOMGZhUjJmd3RCbU9xbHJmXzNJUThfbWRmOWJzZWstcGQ4ckhmMFUtN0FDd0tCT2k1NkhiMUFkVkd2RVJYOWxneHFJQ1JPMm13dHEwRVdjd0duR1RWN3lNajVkQ3VOSHBPaG5rcVNHemo3UVBZTzZMV2NHNndLN1Y4RXFjUGh3ZlYwSWkwd0hGVGZjOTNZYlU?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "Google News",
+      "published_at": "2026-12-05T10:01:49Z",
+      "crawled_at": "2026-12-05T21:09:36.304549"
     },
     {
       "title": "DNA-Inspired Semiconductor Combines Data Storage, Computing and Encryption on One Chip - MK",
       "url": "https://news.google.com/read/CBMiS0FVX3lxTFAwRWVIUS1IRUJsRjlsdU5Sc2VNMHNXNjhRV3ZORXRYcS1rYnM5bkdFYm9HQ2FTTndkNHlLOGdIWkpfTW5ESjRhTE9xYw?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
       "published_at": "2026-12-04T08:38:13Z",
-      "crawled_at": "2026-12-04T21:23:27.567349"
+      "crawled_at": "2026-12-05T21:09:36.304717"
     },
     {
-      "title": "Trump Defends NVIDIA CEO: 'No Semiconductors Without Jensen Huang'",
-      "url": "https://news.google.com/read/CBMibkFVX3lxTFBKSTBrLXFMSF85LU9kd1V4anVSeWdkaFFFaGFCU0pBQkNFQTNQS2o5SGJkUkcyT2lQc3FaQUtqcmtNNVV2U2ZLSHljNTEwYmdtSVdKcE41NjFoQWdDZWtrN016REdRQ1JVb3lXeWp3?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Maxell to Double Semiconductor Process Tape Capacity at Kyoto Site by May 2027 — BigGo Finance",
+      "url": "https://news.google.com/read/CBMidkFVX3lxTE9JZlhPdUR5eU1Kak1MQ3AtcEgwY1FRRXJFWU9PUGNMZVNHdWExcXNiUXE5bUhtaWQxeTFYaml3dW9sYldvcUo1VmRhMUw5ZHRHaXpFLVpzdm82MWM1OHQxRzZIWDBkQTRyZ2ZtWkdTSktmc1BndkE?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T15:25:48Z",
-      "crawled_at": "2026-12-04T21:23:27.567446"
+      "published_at": "2026-12-04T00:35:00Z",
+      "crawled_at": "2026-12-05T21:09:36.304892"
     },
     {
-      "title": "Samsung Identifies 11 US Sites For Semiconductor Fabs As AI Chip Demand Grows",
-      "url": "https://news.google.com/read/CBMixAFBVV95cUxPNjJCbzNtWThFdFZCcE12N0d1X0YzS2RuZDNTVkJuNmdWdWxTNUpjNWlfSUw1SFJnVFMxMThEOFQ1MjFwb1lCck9QX3BEaDVhdDQ1aVhjanlEZmM0MVBiMklGdDNnM3lNemNDdHU2T1dkS2NZWS1lalB1dVNJM3ROeXpkVkk3QmRMME1xcGQxdUhYNTZ5WmE5NXoydi11UHl6bzNVWmplTy13RmFFUGZjbVJReE85ZmtucjhEWGd4Yk5IOUF0?hl=en-US&gl=US&ceid=US%3Aen",
+      "title": "Global Semiconductor Shares Reassess the Pace of AI Infrastructure Spending",
+      "url": "https://news.google.com/read/CBMisgFBVV95cUxQZGpiQjRzUG9rN2NrNzlwTkpKMkFuUElJY2FpWWJxd3hsZWlrQXYtcHF4d1BkVWxzdzNBNXctck91RGxmdW9WRjVfcy1sSUNZaUgxMlJMMWYwQUhvNWpFZmNqOTFCdGlrU0dNSjIzZkl2bFdoNGtjTnZwNmRteng0My1KSkRNYzBJVUdZUDJxMTRZQ19QbEMtcENNTjRKTzdWRENDbHJRUGNRUlNmNmpJVEp3?hl=en-US&gl=US&ceid=US%3Aen",
       "source": "Google News",
-      "published_at": "2026-12-04T08:31:14Z",
-      "crawled_at": "2026-12-04T21:23:27.567541"
+      "published_at": "2026-12-04T15:29:00Z",
+      "crawled_at": "2026-12-05T21:09:36.305083"
+    },
+    {
+      "title": "Haryana plans semiconductor, battery tech hubs with German institute",
+      "url": "https://news.google.com/read/CBMi2gFBVV95cUxPQ3Vyakt5MXByWm85ZEJmakI1NDlhTnFoRUdKSnpiNFlxMlE1NVBSMUZYbkdiVmtDa2xuQ2lsWkpZbmFuemhJVHVueU5NekdMSy1jd0N0dUkzZEdXSU9wSWd1eFZkcnRLYXM0M1NVb3FwczZ2MGQ2T0ljVG1WbEVzVUp1Mk9nM1RyY2g3V0NmelZZRk9mM0U5cFdrUGhCZzYzaGRsUUM3S1RVSE9kaDNxNjFTblVUX2JHLTBtVjNfVjhST09ZcUs3M0MtQXhCYkYyb1h1WXlBSFJud9IB3wFBVV95cUxPemZkV1JaeUNjYlJoSllvY0FhcmttSFhXaFM5bGxZMm9Da0FGa2dxXzhfRkFoUXR4WTN2cWxqNkUwU0N6MF9TNXdhdFdxbHcwVUI5MTZicnNNU1FpSGFFWmMwclNwNVEtNExuY2NOUWk1ZEZ0VTZILUZJWUNMWU5acGowUUpESlNWdFBMaG5UUDFxdll5c0RxMDNSWnV4d3JxTXpkN3A1ZVpXbG00WlRBQ3I4OTJ3UDFiRF9HU0pla3BILUpuczFkT283LTNRQ1B3TnlaM1ZZR0xmdEU0bUZF?hl=en-US&gl=US&ceid=US%3Aen",
+      "source": "The Times of IndiaMore",
+      "published_at": "2026-12-05T03:36:00Z",
+      "crawled_at": "2026-12-05T21:09:36.305219"
     }
   ]
 }
